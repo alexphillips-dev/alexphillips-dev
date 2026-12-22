@@ -69,6 +69,22 @@ test('abort before generating files if data or README sections are missing',asyn
   assert.throws(()=>summarize(raw),/Missing project/);
 });
 
+test('About keeps the full introduction in every size and motion preference',async()=>{
+  const files = render(readme,summarize(await collect(fixture,now)));
+  const block = files.get('README.md').split('<!-- about -->')[1].split('<!-- /about -->')[0];
+  const text = block.match(/alt="([^"]+)"/)[1];
+  assert.match(text,/^I’m Alex\..*Delete.*home here\.$/);
+  for (const suffix of ['', '-motion', '-mobile', '-mobile-motion']) {
+    const path = `assets/about${suffix}.svg`;
+    assert.ok(block.includes(path));
+    const svg = files.get(path);
+    const lines = [...svg.matchAll(/<text class="line"[^>]*>(.*?)<\/text>/g)];
+    const visible = lines.map(([,line]) => line.replace(/<[^>]*>/g,'').replace(' ▌','')).join(' ');
+    assert.equal(visible,text);
+    assert.equal(svg.includes('@keyframes float'),suffix.endsWith('-motion'));
+  }
+});
+
 test('render accessible cards, escaped release links, responsive variants and a static default',async()=>{
   const data = summarize(await collect(fixture,now));
   data.featured.get('GearBeacon').tag = 'v2<&"';

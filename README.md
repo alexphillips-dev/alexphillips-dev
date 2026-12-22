@@ -9,7 +9,14 @@
 
 ## `~/about`
 
-I’m Alex. I build tools for people who run their own servers. If you’ve ever hovered over **Delete** and wondered what still uses that folder, you’ll feel at home here.
+<!-- about -->
+<picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
+  <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
+  <img width="100%" src="./assets/about.svg" alt="I’m Alex. I build tools for people who run their own servers. If you’ve ever hovered over Delete and wondered what still uses that folder, you’ll feel at home here.">
+</picture>
+<!-- /about -->
 
 ## `~/projects`
 

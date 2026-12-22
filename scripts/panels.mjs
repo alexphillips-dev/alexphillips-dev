@@ -17,6 +17,70 @@ export function panel(title, w, h, content, radius=16) {
 `;
 }
 
+const intro = [
+  'I’m Alex. I build tools for people',
+  'who run their own servers.',
+  'If you’ve ever hovered over Delete',
+  'and wondered what still',
+  'uses that',
+  'folder, you’ll feel at home here.',
+];
+export const aboutText = intro.join(' ');
+
+export function about(mobile) {
+  const lines = mobile
+    ? [intro[0], intro[1], intro[2], intro[3] + ' ' + intro[4], intro[5]]
+    : [0,2,4].map(i => intro[i] + ' ' + intro[i+1]);
+  const output = lines.map((line,i) => {
+    const text = escapeText(line)
+      .replace('I’m Alex.', `<tspan fill="${mint}" font-weight="bold">I’m Alex.</tspan>`)
+      .replace('Delete', `<tspan fill="${pink}" font-weight="bold">Delete</tspan>`);
+    const cursor = i === lines.length-1 ? `<tspan class="cursor" fill="${mint}"> ▌</tspan>` : '';
+    const y = mobile ? 157+i*34 : 105+i*36;
+    return `<text class="line" y="${y}" style="animation-delay:${450+i*110}ms">${text}${cursor}</text>`;
+  }).join('\n      ');
+  return panel(aboutText,mobile?540:1000,mobile?329:220,`
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .command {animation: type .45s steps(15) backwards}
+      .line {animation: print .24s ease-out backwards}
+      .cursor {animation: blink 1.3s step-end infinite}
+      .folder {animation: float 3.8s ease-in-out infinite}
+      .eyes {animation: wink 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .spark {animation: twinkle 2s ease-in-out infinite alternate}
+    }
+    @keyframes type {from {clip-path:inset(0 100% 0 0) fill-box} to {clip-path:inset(0) fill-box}}
+    @keyframes print {from {opacity:0;transform:translateY(5px)}}
+    @keyframes blink {60% {opacity:0}}
+    @keyframes float {50% {transform:translateY(-8px)}}
+    @keyframes wink {0%,88%,96%,100% {transform:scaleY(1)} 92% {transform:scaleY(.16)}}
+    @keyframes twinkle {to {opacity:.25}}
+  </style>
+  <g transform="translate(${mobile ? 26 : 34} 0)">
+    <text class="command" y="${mobile ? 72 : 47}" font-size="${mobile ? 28 : 23}" fill="${mint}">❯ <tspan fill="#f3f6ff">cat</tspan> <tspan fill="${violet}">~/about.txt</tspan></text>
+    <path d="M0 ${mobile ? 116 : 69}h${mobile ? 488 : 729}" stroke="#34415e"/>
+    <g font-size="${mobile ? 23 : 20}" fill="#d6e1f6">
+      ${output}
+    </g>
+  </g>
+  <g transform="${mobile ? 'translate(390 17) scale(.69)' : 'translate(812 48)'}">
+    <ellipse cx="73" cy="126" rx="57" ry="5" fill="#28254e"/>
+    <path class="spark" fill="${pink}" d="M-7 32h5v-6h5v6h6v5H3v6h-5v-6h-5zM131 2h5v-6h5v6h6v5h-6v6h-5V7h-5z"/>
+    <path class="spark" style="animation-delay:-1.5s" fill="${blue}" d="M145 88h4v-5h4v5h5v4h-5v5h-4v-5h-4zM86 1h6v6h-6z"/>
+    <g class="folder">
+      <path fill="${violet}" d="M12 19h6v-6h45v6h7v7h54v6h7v68H12z"/>
+      <path fill="#6452b5" d="M18 21h40v6h6v6h60v60H18z"/>
+      <path fill="#e7e0ff" d="M27 39h92v41H27z"/>
+      <path fill="#248f99" d="M10 55h123v52h-6v6H16v-6h-6z"/>
+      <path fill="${mint}" d="M10 52h6v-6h111v6h6v48h-6v6H16v-6h-6z"/>
+      <path fill="#baffef" d="M16 51h111v5H16z"/>
+      <path class="eyes" fill="#13223b" d="M42 68h10v15H42zM91 68h10v15H91z"/>
+      <path fill="#13223b" d="M61 83h6v5h10v-5h6v6h-5v4H66v-4h-5z"/>
+      <path fill="#ff80af" d="M28 84h11v6H28zM104 84h11v6h-11z"/>
+    </g>
+  </g>`);
+}
+
 export function releaseRow({name, tag, date}, index, mobile) {
   const color = projects.find(([slug]) => name === slug)?.[3] ?? gold;
   const w = mobile ? 540 : 1000, h = mobile ? 97 : 64;

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ebf2ff">
+  <title>I’m Alex. I build tools for people who run their own servers. If you’ve ever hovered over Delete and wondered what still uses that folder, you’ll feel at home here.</title>
+  <rect x="1" y="1" width="998" height="218" rx="16" fill="#0b1122" stroke="#323d59" stroke-width="2"/>
+  <g transform="translate(34 0)">
+    <text class="command" y="47" font-size="23" fill="#50ffcd">❯ <tspan fill="#f3f6ff">cat</tspan> <tspan fill="#b192ff">~/about.txt</tspan></text>
+    <path d="M0 69h729" stroke="#34415e"/>
+    <g font-size="20" fill="#d6e1f6">
+      <text class="line" y="105" style="animation-delay:450ms"><tspan fill="#50ffcd" font-weight="bold">I’m Alex.</tspan> I build tools for people who run their own servers.</text>
+      <text class="line" y="141" style="animation-delay:560ms">If you’ve ever hovered over <tspan fill="#ff72b6" font-weight="bold">Delete</tspan> and wondered what still</text>
+      <text class="line" y="177" style="animation-delay:670ms">uses that folder, you’ll feel at home here.<tspan class="cursor" fill="#50ffcd"> ▌</tspan></text>
+    </g>
+  </g>
+  <g transform="translate(812 48)">
+    <ellipse cx="73" cy="126" rx="57" ry="5" fill="#28254e"/>
+    <path class="spark" fill="#ff72b6" d="M-7 32h5v-6h5v6h6v5H3v6h-5v-6h-5zM131 2h5v-6h5v6h6v5h-6v6h-5V7h-5z"/>
+    <path class="spark" style="animation-delay:-1.5s" fill="#60dfff" d="M145 88h4v-5h4v5h5v4h-5v5h-4v-5h-4zM86 1h6v6h-6z"/>
+    <g class="folder">
+      <path fill="#b192ff" d="M12 19h6v-6h45v6h7v7h54v6h7v68H12z"/>
+      <path fill="#6452b5" d="M18 21h40v6h6v6h60v60H18z"/>
+      <path fill="#e7e0ff" d="M27 39h92v41H27z"/>
+      <path fill="#248f99" d="M10 55h123v52h-6v6H16v-6h-6z"/>
+      <path fill="#50ffcd" d="M10 52h6v-6h111v6h6v48h-6v6H16v-6h-6z"/>
+      <path fill="#baffef" d="M16 51h111v5H16z"/>
+      <path class="eyes" fill="#13223b" d="M42 68h10v15H42zM91 68h10v15H91z"/>
+      <path fill="#13223b" d="M61 83h6v5h10v-5h6v6h-5v4H66v-4h-5z"/>
+      <path fill="#ff80af" d="M28 84h11v6H28zM104 84h11v6h-11z"/>
+    </g>
+  </g>
+</svg>
