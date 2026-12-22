@@ -1,11 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="97" viewBox="0 0 540 97" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ebf2ff">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="96" viewBox="0 0 540 96" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#f6e5df">
   <title>FolderView Plus · v2026.12.18.10</title>
-  <rect x="1" y="1" width="538" height="95" rx="9" fill="#0b1122" stroke="#323d59" stroke-width="2"/>
-  <path d="M32 0V97" stroke="#50ffcd" stroke-width="2" opacity=".48"/>
-  <circle cx="32" cy="48.5" r="14" fill="#50ffcd" opacity=".12"/>
-  <circle cx="32" cy="48.5" r="6" fill="#50ffcd"/>
+  <defs><linearGradient id="edge"><stop stop-color="#5e0310"/><stop offset=".4" stop-color="#200207"/><stop offset="1" stop-color="#95091b"/></linearGradient>
+    <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#000" stroke-opacity=".48"/></pattern></defs>
+  <rect width="100%" height="100%" rx="5" fill="#050304"/>
+  <path d="M31 0V96" stroke="#811226" stroke-width="2"/>
+  <path d="M31 38l10 10-10 10-10-10z" fill="#170108" stroke="#ff343e" stroke-width="2"/>
+  <circle cx="31" cy="48" r="4" fill="#ff343e"/>
   <text x="62" y="38" font-size="26" font-weight="bold">FolderView Plus</text>
-  <text x="62" y="74" fill="#50ffcd" font-size="22">v2026.12.18.10</text>
-  <text x="474" y="74" text-anchor="end" fill="#c2d1ee" font-size="21">Dec 18, 2026</text>
-  <path d="M495 55.5l16-16m-15 0h15v15" stroke="#50ffcd" stroke-width="2.5" fill="none"/>
+  <text x="62" y="74" fill="#ff5f67" font-size="22">v2026.12.18.10</text>
+  <text x="474" y="74" text-anchor="end" fill="#cfaeaa" font-size="21">Dec 18, 2026</text>
+  <path d="M495 55l16-16m-15 0h15v15" stroke="#ff343e" stroke-width="2.5" fill="none"/>
+  <rect width="100%" height="100%" fill="url(#scan)" opacity="0.6"/>
+  <rect x="2" y="2" width="536" height="92" rx="5" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+  <path d="M2 12V2H12M528 2h10v10M2 84v10h10M528 94h10v-10" stroke="#f11b2c" stroke-width="1.6" fill="none"/>
 </svg>

@@ -126,6 +126,33 @@ test('daily rotation changes only the archive and always supplies static variant
   }
 });
 
+test('K-17 artwork and navigation cover the complete profile in both layouts',async()=>{
+  const data = summarize(await collect(fixture,now));
+  const files = render(readme,data,now);
+  const html = files.get('README.md');
+  for (const name of ['projects','releases','stack','activity','homelab','connect']) {
+    assert.ok(html.includes(`name="${name}"`));
+    for (const mode of ['','-mobile']) {
+      assert.ok(html.includes(`assets/index-${name}${mode}.svg`));
+    }
+  }
+  for (const [path,svg] of files) {
+    if (!path.endsWith('.svg')) continue;
+    assert.ok(html.includes(path),path);
+    assert.ok(svg.includes('#050304') && svg.includes('#f11b2c'),path);
+    assert.doesNotMatch(svg,/undefined|NaN|Infinity/);
+    for (const [,id] of svg.matchAll(/(?:url\(#|href="#)([\w-]+)/g)) {
+      assert.ok(svg.includes(`id="${id}"`),`${path} references missing ${id}`);
+    }
+  }
+  assert.equal((html.match(/<a href=/g) ?? []).length,projects.length+data.timeline.length+7);
+  assert.equal((html.match(/<img /g) ?? []).length,(html.match(/ alt="[^"]+"/g) ?? []).length);
+  assert.match(html,/template=feature_request.yml/);
+  assert.match(html,/template=bug_report.yml/);
+  assert.match(files.get('assets/terminal-motion.svg'),/CARRIER FOUND/);
+  assert.match(files.get('assets/footer.svg'),/Line 318 remains open/);
+});
+
 test('render accessible cards, escaped release links, responsive variants and a static default',async()=>{
   const data = summarize(await collect(fixture,now));
   data.featured.get('GearBeacon').tag = 'v2<&"';

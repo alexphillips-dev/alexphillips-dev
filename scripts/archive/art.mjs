@@ -1,7 +1,4 @@
-import { escapeText, mono } from '../art.mjs';
-
-const red = '#ff343e';
-const repeat = (count, f) => Array.from({length:count},(_,i)=>f(i)).join('\n');
+import { brackets, escapeText, frameDefs, mono, red, repeat } from '../k17.mjs';
 
 export function wrap(text, width) {
   const lines = [];
@@ -128,14 +125,13 @@ export function archive(record,mobile) {
   ${style}
   <defs>
     <radialGradient id="aura"><stop stop-color="#76000e" stop-opacity=".54"/><stop offset="1" stop-color="#350109" stop-opacity="0"/></radialGradient>
-    <linearGradient id="edge"><stop stop-color="#5e0310"/><stop offset=".4" stop-color="#200207"/><stop offset="1" stop-color="#95091b"/></linearGradient>
-    <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#000" stroke-opacity=".48"/></pattern>
+    ${frameDefs()}
     <pattern id="stripe" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-1 1L1-1M0 9L9 0M8 10L10 8" stroke="#680913" stroke-width="3"/></pattern>
     <clipPath id="slice"><path d="M0 89h${w}v6H0zM0 ${body.bottom-12}h${w}v4H0zM0 144h${w}v2H0z"/></clipPath>
   </defs>
   <rect width="100%" height="100%" rx="7" fill="#050304"/>
   <rect x="2" y="2" width="${w-4}" height="${h-4}" rx="7" fill="none" stroke="url(#edge)" stroke-width="3"/>
-  <path d="M2 30V2H30M${w-30} 2h28v28M2 ${h-30}v28h28M${w-30} ${h-2}h28v-28" stroke="#f11b2c" stroke-width="3" fill="none"/>
+  ${brackets(w,h)}
   <g id="signal" class="tear">
     ${seal(mobile?429:820,sealY,mobile ? .55 : Math.min(1.02,(body.bottom+18)/305))}
     <g transform="translate(${x} ${mobile?49:43})">

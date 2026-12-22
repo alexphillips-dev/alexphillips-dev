@@ -1,32 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="396" height="194" viewBox="0 0 396 194" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="210" viewBox="0 0 406 210" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#f6e5df">
   <title>Appdata Cleanup Plus</title>
-  <defs>
-    <radialGradient id="tint" cx="0" cy="0" r=".8">
-      <stop stop-color="#b192ff" stop-opacity=".1"/><stop offset="1" stop-color="#b192ff" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect x=".75" y=".75" width="394.5" height="192.5" rx="14" fill="#0d1324" stroke="#343d58" stroke-width="1.5"/>
-  <rect x="1" y="1" width="394" height="192" rx="14" fill="url(#tint)"/>
-  <rect x="18" y="16" width="36" height="36" rx="9" fill="#b192ff" fill-opacity=".09" stroke="#b192ff" stroke-opacity=".32"/>
-  <g class="mark"><path transform="translate(24 22) scale(1)" d="M2 7l10-5 10 5v10l-10 5-10-5zM2 7l10 5 10-5M12 12v10M7 4.5l10 5v4" stroke="#b192ff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <text x="66" y="41" fill="#f4f7ff" font-size="20" font-weight="bold">Appdata Cleanup Plus</text>
-  <path d="M360 40l13-13m-12 0h12v12" stroke="#b192ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <g font-size="16.5" fill="#c4cfe2">
-    <text x="20" y="78">Find leftover Docker appdata and move</text>
-    <text x="20" y="100">it to quarantine before deleting it.</text>
+  <defs><linearGradient id="edge"><stop stop-color="#5e0310"/><stop offset=".4" stop-color="#200207"/><stop offset="1" stop-color="#95091b"/></linearGradient>
+    <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#000" stroke-opacity=".48"/></pattern></defs>
+  <rect width="100%" height="100%" rx="5" fill="#050304"/>
+  <path d="M4 4H402V43H4Z" fill="#1c0307"/>
+  <g class="mark"><path transform="translate(16 11) scale(0.98)" d="M2 7l10-5 10 5v10l-10 5-10-5zM2 7l10 5 10-5M12 12v10M7 4.5l10 5v4" stroke="#ff343e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="50" y="28" letter-spacing="1.5" font-size="14" fill="#ff343e">K-17 / P.03</text>
+  <path d="M370 29l13-13m-12 0h12v12" stroke="#ff343e" stroke-width="2" fill="none"/>
+  <text x="18" y="72" font-size="21" font-weight="bold">Appdata Cleanup Plus</text>
+  <g font-size="15" fill="#e3cbc5">
+    <text x="18" y="101">Find leftover Docker appdata and move</text>
+    <text x="18" y="122">it to quarantine before deleting it.</text>
   </g>
-  <circle cx="25" cy="130" r="4.5" fill="#b192ff"/>
-  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14">
-    <text x="38" y="135" fill="#b6c4da">JavaScript</text>
-    <path transform="translate(236 122) scale(0.67)" d="M3 3h9l10 10-9 9L3 12zM9 7.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0" stroke="#b192ff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="376" y="135" text-anchor="end" fill="#b192ff">v2026.12.10.02</text>
-    <path stroke="#29354f" d="M20 148H376"/>
-    <path transform="translate(19 160) scale(0.78)" d="M12 2l3.1 6.4 7 1-5 4.9 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5-4.9 7-1z" stroke="#ffca6e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <path transform="translate(82 160) scale(0.78)" d="M8 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M21 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M14.5 19a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M5.5 8v2q0 2 2 2h9q2 0 2-2V8M12 12v4" stroke="#c4cfe2" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="43" y="175" fill="#dae6ff">4</text>
-    <text x="105" y="175" fill="#dae6ff">2</text>
-    <circle cx="153" cy="170" r="4" fill="#50ffcd"/>
-    <text x="164" y="175" fill="#50ffcd">CI Passing</text>
-    <text x="376" y="175" fill="#b6c4da" text-anchor="end">2026-12-10</text>
+  <g font-size="14">
+    <text x="18" y="152" fill="#ff777c">JavaScript</text>
+    <path transform="translate(247.60000000000002 139) scale(0.67)" d="M3 3h9l10 10-9 9L3 12zM9 7.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0" stroke="#ff343e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="388" y="152" text-anchor="end">v2026.12.10.02</text>
+    <path stroke="#64101d" d="M18 166H388"/>
+    <path transform="translate(17 177) scale(0.78)" d="M12 2l3.1 6.4 7 1-5 4.9 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5-4.9 7-1z" stroke="#ff343e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path transform="translate(81 177) scale(0.78)" d="M8 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M21 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M14.5 19a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M5.5 8v2q0 2 2 2h9q2 0 2-2V8M12 12v4" stroke="#ff343e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="42" y="192">4</text>
+    <text x="105" y="192">2</text>
+    <path d="M151 182h8v8h-8z" fill="#f6e5df"/>
+    <text x="168" y="192" fill="#f6e5df">CI Passing</text>
+    <text x="388" y="192" fill="#cfaeaa" text-anchor="end">2026-12-10</text>
   </g>
+  <rect width="100%" height="100%" fill="url(#scan)" opacity="0.44"/>
+  <rect x="2" y="2" width="402" height="206" rx="5" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+  <path d="M2 14V2H14M392 2h12v12M2 196v12h12M392 208h12v-12" stroke="#f11b2c" stroke-width="1.6" fill="none"/>
 </svg>
