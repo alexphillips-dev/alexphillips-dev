@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="97" viewBox="0 0 540 97" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ebf2ff">
+  <title>Parity Check Tuning Plus · v2026.12.22.02</title>
+  <rect x="1" y="1" width="538" height="95" rx="9" fill="#0b1122" stroke="#323d59" stroke-width="2"/>
+  <path d="M32 0V97" stroke="#ffbf73" stroke-width="2" opacity=".48"/>
+  <circle cx="32" cy="48.5" r="14" fill="#ffbf73" opacity=".12"/>
+  <circle cx="32" cy="48.5" r="6" fill="#ffbf73"/>
+  <text x="62" y="38" font-size="26" font-weight="bold">Parity Check Tuning Plus</text>
+  <text x="62" y="74" fill="#ffbf73" font-size="22">v2026.12.22.02</text>
+  <text x="474" y="74" text-anchor="end" fill="#c2d1ee" font-size="21">Dec 22, 2026</text>
+  <path d="M495 55.5l16-16m-15 0h15v15" stroke="#ffbf73" stroke-width="2.5" fill="none"/>
+</svg>

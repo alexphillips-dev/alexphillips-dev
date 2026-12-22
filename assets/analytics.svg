@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ebf2ff">
+  <title>503 public commit contributions and 75 stable releases from 2026-06-28 to 2026-12-22. 1,048 all-time stable asset downloads. Language shares by bytes — JavaScript 67.4%, PHP 11.9%, Go 6.1%, CSS 5.1%, Other 9.5%.</title>
+  <rect x="1" y="1" width="998" height="308" rx="16" fill="#0b1122" stroke="#323d59" stroke-width="2"/>
+  <defs>
+    <linearGradient id="volume" x2="0" y2="1"><stop stop-color="#50ffcd"/><stop offset="1" stop-color="#6753ed"/></linearGradient>
+  </defs>
+  <g transform="translate(32 48)" font-size="21">
+    <text font-weight="bold" fill="#50ffcd">75 RELEASES</text>
+    <text x="443" text-anchor="end" fill="#b5c5df">26 weeks</text>
+    <text y="44" fill="#b5c5df">1,048 asset downloads · all time</text>
+    <rect x="0" y="181" width="12" height="13" rx="2" fill="url(#volume)"><title>Week of 2026-06-28 • 1 releases</title></rect>
+<rect x="17" y="79" width="12" height="115" rx="2" fill="url(#volume)"><title>Week of 2026-07-05 • 9 releases</title></rect>
+<rect x="34" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-07-12 • 2 releases</title></rect>
+<rect x="51" y="143" width="12" height="51" rx="2" fill="url(#volume)"><title>Week of 2026-07-19 • 4 releases</title></rect>
+<rect x="68" y="194" width="12" height="2" rx="2" fill="#424e6a"><title>Week of 2026-07-26 • 0 releases</title></rect>
+<rect x="85" y="194" width="12" height="2" rx="2" fill="#424e6a"><title>Week of 2026-08-02 • 0 releases</title></rect>
+<rect x="102" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-08-09 • 2 releases</title></rect>
+<rect x="119" y="105" width="12" height="89" rx="2" fill="url(#volume)"><title>Week of 2026-08-16 • 7 releases</title></rect>
+<rect x="136" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-08-23 • 2 releases</title></rect>
+<rect x="153" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-08-30 • 2 releases</title></rect>
+<rect x="170" y="181" width="12" height="13" rx="2" fill="url(#volume)"><title>Week of 2026-09-06 • 1 releases</title></rect>
+<rect x="187" y="130" width="12" height="64" rx="2" fill="url(#volume)"><title>Week of 2026-09-13 • 5 releases</title></rect>
+<rect x="204" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-09-20 • 2 releases</title></rect>
+<rect x="221" y="181" width="12" height="13" rx="2" fill="url(#volume)"><title>Week of 2026-09-27 • 1 releases</title></rect>
+<rect x="238" y="143" width="12" height="51" rx="2" fill="url(#volume)"><title>Week of 2026-10-04 • 4 releases</title></rect>
+<rect x="255" y="156" width="12" height="38" rx="2" fill="url(#volume)"><title>Week of 2026-10-11 • 3 releases</title></rect>
+<rect x="272" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-10-18 • 2 releases</title></rect>
+<rect x="289" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-10-25 • 2 releases</title></rect>
+<rect x="306" y="143" width="12" height="51" rx="2" fill="url(#volume)"><title>Week of 2026-11-01 • 4 releases</title></rect>
+<rect x="323" y="181" width="12" height="13" rx="2" fill="url(#volume)"><title>Week of 2026-11-08 • 1 releases</title></rect>
+<rect x="340" y="194" width="12" height="2" rx="2" fill="#424e6a"><title>Week of 2026-11-15 • 0 releases</title></rect>
+<rect x="357" y="156" width="12" height="38" rx="2" fill="url(#volume)"><title>Week of 2026-11-22 • 3 releases</title></rect>
+<rect x="374" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-11-29 • 2 releases</title></rect>
+<rect x="391" y="156" width="12" height="38" rx="2" fill="url(#volume)"><title>Week of 2026-12-06 • 3 releases</title></rect>
+<rect x="408" y="92" width="12" height="102" rx="2" fill="url(#volume)"><title>Week of 2026-12-13 • 8 releases</title></rect>
+<rect x="425" y="130" width="12" height="64" rx="2" fill="url(#volume)"><title>Week of 2026-12-20 • 5 releases</title></rect>
+    <text y="226" fill="#b5c5df">Jun 28, 2026</text>
+    <text x="443" y="226" fill="#b5c5df" text-anchor="end">Dec 22, 2026</text>
+  </g>
+  <g transform="translate(525 48)" font-size="21">
+    <text font-weight="bold" fill="#b192ff">LANGUAGES</text>
+    <text x="443" text-anchor="end" fill="#b5c5df">by code size</text>
+    <g transform="translate(0 68)">
+      <text>JavaScript</text>
+      <rect x="155" y="-14" width="197" height="13" rx="5" fill="#222c46"/>
+      <rect x="155" y="-14" width="132.9" height="13" rx="5" fill="#50ffcd"/>
+      <text x="443" text-anchor="end">67.4%</text>
+    </g>
+<g transform="translate(0 106)">
+      <text>PHP</text>
+      <rect x="155" y="-14" width="197" height="13" rx="5" fill="#222c46"/>
+      <rect x="155" y="-14" width="23.4" height="13" rx="5" fill="#b192ff"/>
+      <text x="443" text-anchor="end">11.9%</text>
+    </g>
+<g transform="translate(0 144)">
+      <text>Go</text>
+      <rect x="155" y="-14" width="197" height="13" rx="5" fill="#222c46"/>
+      <rect x="155" y="-14" width="12.0" height="13" rx="5" fill="#ff72b6"/>
+      <text x="443" text-anchor="end">6.1%</text>
+    </g>
+<g transform="translate(0 182)">
+      <text>CSS</text>
+      <rect x="155" y="-14" width="197" height="13" rx="5" fill="#222c46"/>
+      <rect x="155" y="-14" width="10.1" height="13" rx="5" fill="#60dfff"/>
+      <text x="443" text-anchor="end">5.1%</text>
+    </g>
+<g transform="translate(0 220)">
+      <text>Other</text>
+      <rect x="155" y="-14" width="197" height="13" rx="5" fill="#222c46"/>
+      <rect x="155" y="-14" width="18.7" height="13" rx="5" fill="#ffbf73"/>
+      <text x="443" text-anchor="end">9.5%</text>
+    </g>
+  </g>
+</svg>

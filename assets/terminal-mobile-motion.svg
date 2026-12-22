@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="596" viewBox="0 0 620 596" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+  <title>Alex Phillips — Unraid plugins and self-hosted tools</title>
+  <style>
+    @media all {
+      .cursor {animation: blink 1.25s steps(1,end) infinite}
+      .boot {animation: boot 2.1s step-end}
+      .boot text {animation: type .46s steps(22) backwards}
+      .identity {animation: reveal 2.45s both}
+      .glitch {animation: split .22s 2.1s}
+    }
+    @keyframes type {from {clip-path:inset(0 100% 0 0) fill-box} to {clip-path:inset(0) fill-box}}
+    @keyframes boot {from {opacity:1} to {opacity:0}}
+    @keyframes reveal {0%,85% {opacity:0} 86%,100% {opacity:1}}
+    @keyframes split {0%,60% {transform:translateX(-1px);fill:#ff72b6} 35%,100% {transform:translateX(0);fill:#50ffcd}}
+    @keyframes blink {65% {opacity:0}}
+  </style>
+  <defs>
+    <clipPath id="window"><rect width="100%" height="100%" rx="18"/></clipPath>
+    <g id="name" fill-rule="evenodd"><path transform="translate(0)" d="M0 9V1h1V0h5v1h1v8H5V6H2v3zM2 2v2h3V2z"/><path transform="translate(8)" d="M0 0h3v7h1v2H1V2H0z"/><path transform="translate(13)" d="M0 8V3h1V2h5v1h1v4H2v1h4v1H1V8zM2 4v1h3V4z"/><path transform="translate(21)" d="M0 2h2v1h1v1h1V3h1V2h2v2H6v1H5v1h1v1h1v2H5V8H4V7H3v1H2v1H0V7h1V6h1V5H1V4H0z"/><path transform="translate(34)" d="M0 0h6v1h1v4H6v1H2v3H0zM2 2v2h3V2z"/><path transform="translate(42)" d="M0 0h2v3h1V2h3v1h1v6H5V4H3v1H2v4H0z"/><path transform="translate(50)" d="M1 0h2v2H1zM0 3h3v4h1v2H0V7h1V5H0z"/><path transform="translate(55)" d="M0 0h3v7h1v2H1V2H0z"/><path transform="translate(60)" d="M0 0h3v7h1v2H1V2H0z"/><path transform="translate(65)" d="M1 0h2v2H1zM0 3h3v4h1v2H0V7h1V5H0z"/><path transform="translate(70)" d="M0 2h6v1h1v5H6v1H2v2H0zM2 4v3h3V4z"/><path transform="translate(78)" d="M1 2h6v2H2v1h4v1h1v2H6v1H0V7h5V6H1V5H0V3h1z"/></g>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop stop-color="#080d1c" stop-opacity="0"/><stop offset="1" stop-color="#080d1c"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#window)">
+    <rect width="100%" height="100%" fill="#080d1c"/>
+    <g transform="translate(-380 24)">
+      <svg width="1000" height="320" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#080b1e"/>
+      <stop offset=".47" stop-color="#271953"/>
+      <stop offset=".76" stop-color="#993a9d"/>
+      <stop offset="1" stop-color="#0a1021"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ff5855" stop-opacity=".9"/>
+      <stop offset=".52" stop-color="#ff3378" stop-opacity=".39"/>
+      <stop offset="1" stop-color="#eb1484" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff597"/>
+      <stop offset=".32" stop-color="#ffad6c"/>
+      <stop offset=".65" stop-color="#ff549a"/>
+      <stop offset="1" stop-color="#fc20ba"/>
+    </linearGradient>
+    <clipPath id="stripes">
+      <path d="M644 46h214v69H644z M644 117h214v14H644z M644 134h214v12H644z M644 150h214v11H644z M644 166h214v9H644z M644 181h214v7H644z M644 195h214v6H644z M644 209h214v4H644z M644 222h214v3H644z"/>
+    </clipPath>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#713783"/>
+      <stop offset=".13" stop-color="#351960"/>
+      <stop offset=".5" stop-color="#151039"/>
+      <stop offset="1" stop-color="#060c22"/>
+    </linearGradient>
+    <linearGradient id="grid">
+      <stop stop-color="#512bbb"/><stop offset=".54" stop-color="#9651fc"/>
+      <stop offset=".75" stop-color="#ff78ca"/><stop offset="1" stop-color="#7752e8"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#070c19"/><stop offset=".41" stop-color="#080d1c" stop-opacity=".98"/>
+      <stop offset=".665" stop-color="#080b1e" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stars" width="211" height="109" patternUnits="userSpaceOnUse">
+      <path stroke="#e8dbff" opacity=".8" d="M12 17h1.5m29 65h1M91 21h1m97 43h1M132 10h1M69 90h1M54 60h2M146 89h1"/>
+      <circle cx="116" cy="46" r="1.15" fill="#a09fff"/>
+      <circle cx="178" cy="31" r=".85" fill="#ff90db"/>
+      <path fill="#e4ebff" d="M32 30l.7 3.4 3.3.6-3.3.7L32 38l-.7-3.3L28 34l3.3-.6z"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0H4" stroke="#05081a" stroke-opacity=".25"/>
+    </pattern>
+    <linearGradient id="trail">
+      <stop stop-color="#ffdbff"/><stop offset="1" stop-color="#9c63ff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="ridge" stroke-linejoin="round">
+      <path fill="#151035" stroke="#a759ff" stroke-width="1.5" d="M0 235V118l41 27 26-8 24 15 33-13 48 19 51-47 28 22 34-13 35 39 19-6 37 35 63-20 67 39 38 9 31 19z"/>
+      <g stroke="#8849df" stroke-width=".9" fill="none">
+        <path d="M0 141l43 19 28-6 21 12 36-9 50 15 47-40 30 19 31-12 37 33 18-5 41 31 55-19 70 35 41 10 27 11
+          M0 162l45 11 30-4 22 11 38-7 48 12 45-33 30 15 32-10 37 28 19-5 42 27 51-16 70 30 66 14
+          M0 183l50 5 29-2 25 9 39-6 47 8 42-26 30 11 33-6 36 22 20-4 42 20 48-11 75 25 59 7
+          M0 201l85-1 26 7 42-3 44 5 40-19 31 9 34-6 36 18 23-3 42 13 38-6 70 15 64 5
+          M0 216l217 5 26-11 32 5 35-4 35 11 26-1 39 8 32-3 66 8"/>
+        <path d="M41 145L62 235M67 137l31 98m-7-83 35 83m-2-96 45 96m3-77 54 77m-3-124 26 124m2-102 32 102m2-115 36 115m-1-76 35 76m-16-82 40 82m-3-47 50 47m13-67 11 67m56-28 23 28"/>
+      </g>
+    </g>
+  </defs>
+  <style>
+    @media all {
+      .meteor {animation: shoot 10s ease-out infinite}
+      .horizon {animation: drift 5s linear infinite}
+      .stars {animation: sparkle 4s ease-in-out infinite alternate}
+    }
+    @keyframes shoot {0%,62% {opacity:0} 64% {opacity:1} 74%,100% {transform:translate(-158px,69px);opacity:0}}
+    @keyframes drift {to {transform:translateY(1px) scaleY(1.5)}}
+    @keyframes sparkle {to {opacity:.52}}
+  </style>
+  <path fill="url(#sky)" d="M0 0H1000V320H0z"/>
+  <path class="stars" fill="url(#stars)" d="M0 0H1000V208H0z"/>
+  <path class="meteor" fill="url(#trail)" opacity="0" d="M908 66l88-38-85 39z"/>
+  <circle cx="750" cy="166" r="226" fill="url(#halo)"/>
+  <circle cx="750" cy="144" r="96" fill="url(#sun)" clip-path="url(#stripes)"/>
+  <path fill="#592372" d="M410 238v-79l115 33 41-19 20 8 44-23 60 42 19-5 21 21 16 4 43-28 16 6 72-51 130 38v53z"/>
+  <path fill="#32185b" d="M450 234l149-44 16 8 34-13 53 30 13-4 19 14 16-3 32-15 11 1 79-35 159 45v19z"/>
+  <use href="#ridge" transform="translate(250 17) scale(.85 .925)"/>
+  <use href="#ridge" transform="translate(1107 -56) scale(-.59 1.235)"/>
+  <path fill="url(#ground)" d="M0 234H1000V320H0z"/>
+  <g stroke="url(#grid)" fill="none" stroke-width="1" opacity=".9">
+    <path d="M0 234H1000 M740 234L74 320M741 234L194 320M742 234L300 320M743 234L394 320M744 234L475 320M745 234L542 320M746 234L602 320M747 234L651 320M748 234L701 320M750 234V320M752 234L799 320M753 234L849 320M754 234L898 320M755 234L958 320M756 234L1025 320M757 234L1106 320M758 234L1200 320M759 234L1306 320M760 234L1426 320"/>
+    <g transform="translate(0 234)">
+      <path class="horizon" d="M0 0H1000M0 1H1000M0 2.5H1000M0 4.75H1000M0 8.125H1000M0 13.188H1000M0 20.78H1000M0 32.17H1000M0 49.26H1000M0 74.89H1000M0 113.33H1000"/>
+    </g>
+  </g>
+  <path fill="url(#scan)" d="M0 0H1000V320H0z"/>
+  <path fill="url(#shade)" d="M0 0H1000V320H0z"/>
+</svg>
+
+    </g>
+    <rect y="210" width="620" height="85" fill="url(#fade)"/><rect y="295" width="620" height="52" fill="#080d1c"/>
+    <path fill="#101729" d="M0 0H620V48H0z"/>
+    <path stroke="#26334c" d="M0 48H620"/>
+    <circle cx="28" cy="24" r="6" fill="#ff6485"/><circle cx="49" cy="24" r="6" fill="#ffd076"/>
+    <circle cx="70" cy="24" r="6" fill="#50ffcd"/>
+    <text x="50%" y="31" text-anchor="middle" font-size="21" fill="#b9c5de">alexphillips-dev ~ zsh</text>
+    <path transform="translate(560 15)" d="M0 18v-5m8 5v-9m8 9V5m8 13V1" stroke="#50ffcd" stroke-width="5"/>
+    <g transform="translate(32 288)" class="boot" opacity="0" fill="#dce7ff" font-size="23">
+      <text fill="#50ffcd">alex@homelab ~ ❯ ./initialize.sh</text>
+      <text y="35" style="animation-delay:0.36s"><tspan fill="#50ffcd">[ OK ] </tspan>Loading Unraid plugins</text>
+      <text y="70" style="animation-delay:0.72s"><tspan fill="#50ffcd">[ OK ] </tspan>Reading GitHub stats</text>
+      <text y="105" style="animation-delay:1.08s"><tspan fill="#50ffcd">[ OK ] </tspan>Indexing releases</text>
+      <text y="140" style="animation-delay:1.44s"><tspan fill="#50ffcd">[ OK ] </tspan>Welcome back, Alex.</text>
+    </g>
+    <g class="identity" transform="translate(32 288)">
+      <text font-size="26" fill="#50ffcd">alex@homelab<tspan fill="#b192ff"> ~ </tspan>❯ <tspan fill="#e8f0ff">whoami</tspan></text>
+      <g transform="translate(0 32) scale(5.9)" shape-rendering="crispEdges">
+        <use href="#name" y=".55" fill="#49467b"/>
+        <use class="glitch" href="#name" fill="#f2f7ff"/>
+        <path class="cursor" fill="#50ffcd" d="M86 7.5h6V9h-6z"/>
+      </g>
+      <text y="142" font-size="25" fill="#c9d4ec">Unraid plugins <tspan fill="#50ffcd">/</tspan> Self-hosted tools</text>
+    </g>
+    <g transform="translate(0 458)" text-anchor="middle">
+      <rect width="100%" height="140" fill="#0e1426"/>
+      <path stroke="#344363" d="M0 0H620M155 24v90M310 24v90M465 24v90"/>
+      <g transform="translate(77.5 0)">
+      <path transform="translate(-12 16) scale(1)" d="M5 18V5a2 2 0 012-2h12v18H7a2 2 0 010-4h12M9 7h6" stroke="#50ffcd" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="84" font-weight="bold" font-size="40" fill="#f4f8ff">12</text>
+      <text y="116" font-size="20" letter-spacing="1.5" fill="#50ffcd">REPOS</text>
+    </g>
+<g transform="translate(232.5 0)">
+      <path transform="translate(-12 16) scale(1)" d="M12 2l3.1 6.4 7 1-5 4.9 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5-4.9 7-1z" stroke="#ffcc70" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="84" font-weight="bold" font-size="40" fill="#f4f8ff">49</text>
+      <text y="116" font-size="20" letter-spacing="1.5" fill="#ffcc70">STARS</text>
+    </g>
+<g transform="translate(387.5 0)">
+      <path transform="translate(-12 16) scale(1)" d="M8 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M21 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M14.5 19a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0M5.5 8v2q0 2 2 2h9q2 0 2-2V8M12 12v4" stroke="#b192ff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="84" font-weight="bold" font-size="40" fill="#f4f8ff">10</text>
+      <text y="116" font-size="20" letter-spacing="1.5" fill="#b192ff">FORKS</text>
+    </g>
+<g transform="translate(542.5 0)">
+      <path transform="translate(-12 16) scale(1)" d="M3 3h9l10 10-9 9L3 12zM9 7.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0" stroke="#ff72b6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="84" font-weight="bold" font-size="40" fill="#f4f8ff">181</text>
+      <text y="116" font-size="20" letter-spacing="1.5" fill="#ff72b6">RELEASES</text>
+    </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="618" height="594" rx="17" fill="none" stroke="#353e5d" stroke-width="2"/>
+</svg>

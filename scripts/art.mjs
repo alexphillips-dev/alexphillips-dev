@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs';
 
 const sky = readFileSync(new URL('./sky.svg', import.meta.url), 'utf8');
-const mono = "ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace";
-const mint = '#50ffcd', violet = '#b192ff', pink = '#ff72b6', blue = '#60dfff';
+export const mono = "ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace";
+export const mint = '#50ffcd', violet = '#b192ff', pink = '#ff72b6', blue = '#60dfff';
 
 export function escapeText(value) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -21,7 +21,7 @@ const icons = {
   traffic: 'M2 6h12m-4-4 4 4-4 4M22 18H10m4-4-4 4 4 4M3 20v-8m4 8v-5M21 4v8m-4-8v5',
 };
 
-function icon(name, color, x, y, scale = 1) {
+export function icon(name, color, x, y, scale = 1) {
   return `<path transform="translate(${x} ${y}) scale(${scale})" d="${icons[name]}" stroke="${color}" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
 }
 
@@ -66,7 +66,15 @@ export function header(stats, mobile) {
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .cursor {animation: blink 1.25s steps(1,end) infinite}
+      .boot {animation: boot 2.1s step-end}
+      .boot text {animation: type .46s steps(22) backwards}
+      .identity {animation: reveal 2.45s both}
+      .glitch {animation: split .22s 2.1s}
     }
+    @keyframes type {from {clip-path:inset(0 100% 0 0) fill-box} to {clip-path:inset(0) fill-box}}
+    @keyframes boot {from {opacity:1} to {opacity:0}}
+    @keyframes reveal {0%,85% {opacity:0} 86%,100% {opacity:1}}
+    @keyframes split {0%,60% {transform:translateX(-1px);fill:${pink}} 35%,100% {transform:translateX(0);fill:${mint}}}
     @keyframes blink {65% {opacity:0}}
   </style>
   <defs>
@@ -88,11 +96,16 @@ ${mobile ? '    <rect y="210" width="620" height="85" fill="url(#fade)"/><rect y
     <circle cx="70" cy="24" r="6" fill="${mint}"/>
     <text x="50%" y="31" text-anchor="middle" font-size="${mobile ? 21 : 18}" fill="#b9c5de">alexphillips-dev ~ zsh</text>
     <path transform="translate(${width - 60} 15)" d="M0 18v-5m8 5v-9m8 9V5m8 13V1" stroke="${mint}" stroke-width="5"/>
-    <g transform="translate(${mobile ? '32 288' : '48 122'})">
+    <g transform="translate(${mobile ? '32 288' : '48 122'})" class="boot" opacity="0" fill="#dce7ff" font-size="${mobile ? 23 : 21}">
+      <text fill="${mint}">alex@homelab ~ ❯ ./initialize.sh</text>
+      ${['Loading Unraid plugins', 'Reading GitHub stats', 'Indexing releases', 'Welcome back, Alex.'].map((line,i) =>
+        `<text y="${(i+1)*35}" style="animation-delay:${(i+1)*.36}s"><tspan fill="${mint}">[ OK ] </tspan>${line}</text>`).join('\n      ')}
+    </g>
+    <g class="identity" transform="translate(${mobile ? '32 288' : '48 122'})">
       <text font-size="${mobile ? 26 : 22}" fill="${mint}">alex@homelab<tspan fill="${violet}"> ~ </tspan>❯ <tspan fill="#e8f0ff">whoami</tspan></text>
       <g transform="translate(0 32) scale(5.9)" shape-rendering="crispEdges">
         <use href="#name" y=".55" fill="#49467b"/>
-        <use href="#name" fill="#f2f7ff"/>
+        <use class="glitch" href="#name" fill="#f2f7ff"/>
         <path class="cursor" fill="${mint}" d="M86 7.5h6V9h-6z"/>
       </g>
       <text y="142" font-size="${mobile ? 25 : 23}" fill="#c9d4ec">Unraid plugins <tspan fill="${mint}">/</tspan> Self-hosted tools</text>
@@ -117,19 +130,26 @@ export const projects = [
   ['Data-Volume-Monitor', 'Data Volume Monitor', 'traffic', '#9bdc7e', 'Track network usage and pause selected', 'containers when you reach a data cap.'],
 ];
 
-export function card([repo, name, symbol, color, line1, line2], {language, tag}) {
-  const version = escapeText(tag);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="396" height="156" viewBox="0 0 396 156" font-family="Arial, Helvetica, sans-serif">
+export function card([, name, symbol, color, line1, line2], {language, tag, stars, forks, updated, ci}) {
+  const version = tag.length > 20 ? tag.slice(0,19) + '…' : tag;
+  const light = ci === 'Passing' ? mint : ci === 'No CI' ? '#a2aecb' : ci === 'Pending' ? '#ffbf73' : pink;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="396" height="194" viewBox="0 0 396 194" font-family="Arial, Helvetica, sans-serif">
   <title>${name}</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .mark {animation: pulse 4s ease-in-out infinite}
+    }
+    @keyframes pulse {50% {transform:translateY(-2px);filter:drop-shadow(0 0 4px ${color})}}
+  </style>
   <defs>
     <radialGradient id="tint" cx="0" cy="0" r=".8">
       <stop stop-color="${color}" stop-opacity=".1"/><stop offset="1" stop-color="${color}" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x=".75" y=".75" width="394.5" height="154.5" rx="14" fill="#0d1324" stroke="#343d58" stroke-width="1.5"/>
-  <rect x="1" y="1" width="394" height="154" rx="14" fill="url(#tint)"/>
+  <rect x=".75" y=".75" width="394.5" height="192.5" rx="14" fill="#0d1324" stroke="#343d58" stroke-width="1.5"/>
+  <rect x="1" y="1" width="394" height="192" rx="14" fill="url(#tint)"/>
   <rect x="18" y="16" width="36" height="36" rx="9" fill="${color}" fill-opacity=".09" stroke="${color}" stroke-opacity=".32"/>
-  ${icon(symbol, color, 24, 22)}
+  <g class="mark">${icon(symbol, color, 24, 22)}</g>
   <text x="66" y="41" fill="#f4f7ff" font-size="20" font-weight="bold">${name}</text>
   <path d="M360 40l13-13m-12 0h12v12" stroke="${color}" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-size="16.5" fill="#c4cfe2">
@@ -139,8 +159,16 @@ export function card([repo, name, symbol, color, line1, line2], {language, tag})
   <circle cx="25" cy="130" r="4.5" fill="${color}"/>
   <g font-family="${mono}" font-size="14">
     <text x="38" y="135" fill="#b6c4da">${escapeText(language)}</text>
-    ${icon('releases', color, 355 - tag.length * 8.5, 122, .67)}
-    <text x="376" y="135" text-anchor="end" fill="${color}">${version}</text>
+    ${icon('releases', color, 355 - version.length * 8.5, 122, .67)}
+    <text x="376" y="135" text-anchor="end" fill="${color}">${escapeText(version)}</text>
+    <path stroke="#29354f" d="M20 148H376"/>
+    ${icon('stars','#ffca6e',19,160,.78)}
+    ${icon('forks','#c4cfe2',82,160,.78)}
+    <text x="43" y="175" fill="#dae6ff">${stars}</text>
+    <text x="105" y="175" fill="#dae6ff">${forks}</text>
+    <circle cx="153" cy="170" r="4" fill="${light}"/>
+    <text x="164" y="175" fill="${light}">${ci === 'No CI' ? ci : 'CI ' + ci}</text>
+    <text x="376" y="175" fill="#b6c4da" text-anchor="end">${updated}</text>
   </g>
 </svg>
 `;

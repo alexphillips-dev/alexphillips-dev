@@ -1,11 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
   <title>Alex Phillips — Unraid plugins and self-hosted tools</title>
-  <style>
-    @media (prefers-reduced-motion: no-preference) {
-      .cursor {animation: blink 1.25s steps(1,end) infinite}
-    }
-    @keyframes blink {65% {opacity:0}}
-  </style>
   <defs>
     <clipPath id="window"><rect width="100%" height="100%" rx="18"/></clipPath>
     <g id="name" fill-rule="evenodd"><path transform="translate(0)" d="M0 9V1h1V0h5v1h1v8H5V6H2v3zM2 2v2h3V2z"/><path transform="translate(8)" d="M0 0h3v7h1v2H1V2H0z"/><path transform="translate(13)" d="M0 8V3h1V2h5v1h1v4H2v1h4v1H1V8zM2 4v1h3V4z"/><path transform="translate(21)" d="M0 2h2v1h1v1h1V3h1V2h2v2H6v1H5v1h1v1h1v2H5V8H4V7H3v1H2v1H0V7h1V6h1V5H1V4H0z"/><path transform="translate(34)" d="M0 0h6v1h1v4H6v1H2v3H0zM2 2v2h3V2z"/><path transform="translate(42)" d="M0 0h2v3h1V2h3v1h1v6H5V4H3v1H2v4H0z"/><path transform="translate(50)" d="M1 0h2v2H1zM0 3h3v4h1v2H0V7h1V5H0z"/><path transform="translate(55)" d="M0 0h3v7h1v2H1V2H0z"/><path transform="translate(60)" d="M0 0h3v7h1v2H1V2H0z"/><path transform="translate(65)" d="M1 0h2v2H1zM0 3h3v4h1v2H0V7h1V5H0z"/><path transform="translate(70)" d="M0 2h6v1h1v5H6v1H2v2H0zM2 4v3h3V4z"/><path transform="translate(78)" d="M1 2h6v2H2v1h4v1h1v2H6v1H0V7h5V6H1V5H0V3h1z"/></g>
@@ -76,16 +70,6 @@
       </g>
     </g>
   </defs>
-  <style>
-    @media (prefers-reduced-motion: no-preference) {
-      .meteor {animation: shoot 10s ease-out infinite}
-      .horizon {animation: drift 5s linear infinite}
-      .stars {animation: sparkle 4s ease-in-out infinite alternate}
-    }
-    @keyframes shoot {0%,62% {opacity:0} 64% {opacity:1} 74%,100% {transform:translate(-158px,69px);opacity:0}}
-    @keyframes drift {to {transform:translateY(1px) scaleY(1.5)}}
-    @keyframes sparkle {to {opacity:.52}}
-  </style>
   <path fill="url(#sky)" d="M0 0H1000V320H0z"/>
   <path class="stars" fill="url(#stars)" d="M0 0H1000V208H0z"/>
   <path class="meteor" fill="url(#trail)" opacity="0" d="M908 66l88-38-85 39z"/>
@@ -114,11 +98,18 @@
     <circle cx="70" cy="24" r="6" fill="#50ffcd"/>
     <text x="50%" y="31" text-anchor="middle" font-size="18" fill="#b9c5de">alexphillips-dev ~ zsh</text>
     <path transform="translate(940 15)" d="M0 18v-5m8 5v-9m8 9V5m8 13V1" stroke="#50ffcd" stroke-width="5"/>
-    <g transform="translate(48 122)">
+    <g transform="translate(48 122)" class="boot" opacity="0" fill="#dce7ff" font-size="21">
+      <text fill="#50ffcd">alex@homelab ~ ❯ ./initialize.sh</text>
+      <text y="35" style="animation-delay:0.36s"><tspan fill="#50ffcd">[ OK ] </tspan>Loading Unraid plugins</text>
+      <text y="70" style="animation-delay:0.72s"><tspan fill="#50ffcd">[ OK ] </tspan>Reading GitHub stats</text>
+      <text y="105" style="animation-delay:1.08s"><tspan fill="#50ffcd">[ OK ] </tspan>Indexing releases</text>
+      <text y="140" style="animation-delay:1.44s"><tspan fill="#50ffcd">[ OK ] </tspan>Welcome back, Alex.</text>
+    </g>
+    <g class="identity" transform="translate(48 122)">
       <text font-size="22" fill="#50ffcd">alex@homelab<tspan fill="#b192ff"> ~ </tspan>❯ <tspan fill="#e8f0ff">whoami</tspan></text>
       <g transform="translate(0 32) scale(5.9)" shape-rendering="crispEdges">
         <use href="#name" y=".55" fill="#49467b"/>
-        <use href="#name" fill="#f2f7ff"/>
+        <use class="glitch" href="#name" fill="#f2f7ff"/>
         <path class="cursor" fill="#50ffcd" d="M86 7.5h6V9h-6z"/>
       </g>
       <text y="142" font-size="23" fill="#c9d4ec">Unraid plugins <tspan fill="#50ffcd">/</tspan> Self-hosted tools</text>

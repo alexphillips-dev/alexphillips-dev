@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="171" viewBox="0 0 1000 171" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ebf2ff">
+  <title>Thanks for visiting.</title>
+  <rect x="1" y="1" width="998" height="169" rx="16" fill="#0b1122" stroke="#323d59" stroke-width="2"/>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#0b1122"/><stop offset="1" stop-color="#422453"/></linearGradient>
+    <clipPath id="bounds"><rect x="2" y="2" width="996" height="167" rx="14"/></clipPath>
+  </defs>
+  <style>
+    @media all {
+      .cursor {animation: blink 1.3s step-end infinite}
+      .ridge {animation: shimmer 4s alternate infinite ease-in-out}
+    }
+    @keyframes blink {60% {opacity:0}}
+    @keyframes shimmer {to {opacity:.54}}
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="100%" height="100%" fill="url(#night)"/>
+    <g transform="translate(836 46)">
+      <circle r="22" fill="#fec9a3"/><circle cx="-8" cy="-7" r="21" fill="#15152c"/>
+      <circle cx="-157" cy="-41" r="1.6" fill="#dbcaff"/>
+<circle cx="-74" cy="-4" r="1" fill="#dbcaff"/>
+<circle cx="9" cy="33" r="1" fill="#dbcaff"/>
+<circle cx="92" cy="-34" r="1" fill="#dbcaff"/>
+<circle cx="-135" cy="3" r="1.6" fill="#dbcaff"/>
+<circle cx="-52" cy="40" r="1" fill="#dbcaff"/>
+<circle cx="31" cy="-27" r="1" fill="#dbcaff"/>
+<circle cx="114" cy="10" r="1" fill="#dbcaff"/>
+<circle cx="-113" cy="47" r="1.6" fill="#dbcaff"/>
+<circle cx="-30" cy="-20" r="1" fill="#dbcaff"/>
+<circle cx="53" cy="17" r="1" fill="#dbcaff"/>
+<circle cx="136" cy="54" r="1" fill="#dbcaff"/>
+<circle cx="-91" cy="-13" r="1.6" fill="#dbcaff"/>
+<circle cx="-8" cy="24" r="1" fill="#dbcaff"/>
+<circle cx="75" cy="61" r="1" fill="#dbcaff"/>
+<circle cx="-152" cy="-6" r="1" fill="#dbcaff"/>
+<circle cx="-69" cy="31" r="1.6" fill="#dbcaff"/>
+<circle cx="14" cy="-36" r="1" fill="#dbcaff"/>
+<circle cx="97" cy="1" r="1" fill="#dbcaff"/>
+<circle cx="-130" cy="38" r="1" fill="#dbcaff"/>
+<circle cx="-47" cy="-29" r="1.6" fill="#dbcaff"/>
+<circle cx="36" cy="8" r="1" fill="#dbcaff"/>
+<circle cx="119" cy="45" r="1" fill="#dbcaff"/>
+<circle cx="-108" cy="-22" r="1" fill="#dbcaff"/>
+<circle cx="-25" cy="15" r="1.6" fill="#dbcaff"/>
+<circle cx="58" cy="52" r="1" fill="#dbcaff"/>
+<circle cx="141" cy="-15" r="1" fill="#dbcaff"/>
+<circle cx="-86" cy="22" r="1" fill="#dbcaff"/>
+<circle cx="-3" cy="59" r="1.6" fill="#dbcaff"/>
+<circle cx="80" cy="-8" r="1" fill="#dbcaff"/>
+<circle cx="-147" cy="29" r="1" fill="#dbcaff"/>
+<circle cx="-64" cy="-38" r="1" fill="#dbcaff"/>
+<circle cx="19" cy="-1" r="1.6" fill="#dbcaff"/>
+<circle cx="102" cy="36" r="1" fill="#dbcaff"/>
+    </g>
+    <g class="ridge" transform="translate(450 0)">
+      <path d="M-460 171H110L215 153 266 131 301 141 375 96 412 120 471 72 538 114 580 93" fill="none" stroke="#ff72b6" stroke-width="1.5"/>
+<path d="M-460 171H110L215 156 266 135 301 144 375 103 412 126 471 82 538 119 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+<path d="M-460 171H110L215 159 266 139 301 147 375 110 412 132 471 92 538 124 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+<path d="M-460 171H110L215 162 266 143 301 150 375 117 412 138 471 102 538 129 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+<path d="M-460 171H110L215 165 266 147 301 153 375 124 412 144 471 112 538 134 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+<path d="M-460 171H110L215 168 266 151 301 156 375 131 412 150 471 122 538 139 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+<path d="M-460 171H110L215 171 266 155 301 159 375 138 412 156 471 132 538 144 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+<path d="M-460 171H110L215 174 266 159 301 162 375 145 412 162 471 142 538 149 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+<path d="M-460 171H110L215 177 266 163 301 165 375 152 412 168 471 152 538 154 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+<path d="M-460 171H110L215 180 266 167 301 168 375 159 412 174 471 162 538 159 580 93" fill="none" stroke="#9059ef" stroke-width="1.5"/>
+    </g>
+  </g>
+  <text x="32" y="43" fill="#50ffcd" font-size="21">alex@homelab ~ ❯ <tspan fill="white">exit</tspan></text>
+  <text x="32" y="91" font-size="29" font-weight="bold">Thanks for visiting.</text>
+  <text x="32" y="132" fill="#d9cdf9" font-size="18">Connection closed.<tspan fill="#50ffcd" class="cursor"> █</tspan></text>
+</svg>

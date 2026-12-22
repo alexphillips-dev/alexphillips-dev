@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="660" viewBox="0 0 512 660" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ebf2ff">
+  <title>Languages, infrastructure and tools</title>
+  <rect x="1" y="1" width="510" height="658" rx="16" fill="#0b1122" stroke="#323d59" stroke-width="2"/>
+  <g text-anchor="middle"><g transform="translate(96 32)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#50ffcd" fill-opacity=".04" stroke="#50ffcd" stroke-opacity=".24"/>
+      <text font-size="29" y="30" font-weight="bold" fill="#50ffcd">JS</text>
+      <text y="64" font-size="21">JavaScript</text>
+    </g>
+<g transform="translate(256 32)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#b192ff" fill-opacity=".04" stroke="#b192ff" stroke-opacity=".24"/>
+      <text font-size="29" y="30" font-weight="bold" fill="#b192ff">Py</text>
+      <text y="64" font-size="21">Python</text>
+    </g>
+<g transform="translate(416 32)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#ff72b6" fill-opacity=".04" stroke="#ff72b6" stroke-opacity=".24"/>
+      <text font-size="29" y="30" font-weight="bold" fill="#ff72b6">php</text>
+      <text y="64" font-size="21">PHP</text>
+    </g>
+<g transform="translate(96 138)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#60dfff" fill-opacity=".04" stroke="#60dfff" stroke-opacity=".24"/>
+      <text font-size="29" y="30" font-weight="bold" fill="#60dfff">Go</text>
+      <text y="64" font-size="21">Go</text>
+    </g>
+<g transform="translate(256 138)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#ffbf73" fill-opacity=".04" stroke="#ffbf73" stroke-opacity=".24"/>
+      <text font-size="29" y="30" font-weight="bold" fill="#ffbf73">C++</text>
+      <text y="64" font-size="21">C++</text>
+    </g>
+<g transform="translate(416 138)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#9bdc7e" fill-opacity=".04" stroke="#9bdc7e" stroke-opacity=".24"/>
+      <text font-size="29" y="30" font-weight="bold" fill="#9bdc7e">&gt;_</text>
+      <text y="64" font-size="21">Bash</text>
+    </g>
+<g transform="translate(96 244)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#ff72b6" fill-opacity=".04" stroke="#ff72b6" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M4 10v4m4-8v12m4-14v16m4-14v12m4-8v4" stroke="#ff72b6" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">Unraid</text>
+    </g>
+<g transform="translate(256 244)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#60dfff" fill-opacity=".04" stroke="#60dfff" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M2 13h16l3-3 1 3-3 2q-2 6-10 5-6 0-7-7zM5 12V9h12v3M8 9V6h6v6M11 12V3h3v4" stroke="#60dfff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">Docker</text>
+    </g>
+<g transform="translate(416 244)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#ffbf73" fill-opacity=".04" stroke="#ffbf73" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M7 10V7a5 5 0 0110 0v3l4 7-4 4-5-1-5 1-4-4zM10 7h.1M14 7h.1M10 10l2 1 2-1M7 17l2-4m8 4-2-4" stroke="#ffbf73" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">Linux</text>
+    </g>
+<g transform="translate(96 350)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#9bdc7e" fill-opacity=".04" stroke="#9bdc7e" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M2 4h20v13H2zM8 21h8m-4-4v4M6 8l3 2-3 2m6 0h5" stroke="#9bdc7e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">KVM</text>
+    </g>
+<g transform="translate(256 350)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#50ffcd" fill-opacity=".04" stroke="#50ffcd" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M3 6a9 3.5 0 1018 0 9 3.5 0 10-18 0v12c0 5 18 5 18 0V6M3 12c0 5 18 5 18 0" stroke="#50ffcd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">ZFS</text>
+    </g>
+<g transform="translate(416 350)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#b192ff" fill-opacity=".04" stroke="#b192ff" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M12 2l10 10-10 10L2 12zM8 6l8 8M12 10v6m1 0a1 1 0 11-2 0 1 1 0 012 0m4-2a1 1 0 11-2 0 1 1 0 012 0" stroke="#b192ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">Git</text>
+    </g>
+<g transform="translate(96 456)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#ffbf73" fill-opacity=".04" stroke="#ffbf73" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M8 6a3 3 0 11-6 0 3 3 0 016 0M8 6h8l-2-2m2 2-2 2M5 9v6q0 2 2 2h4m11 0a5 5 0 11-10 0 5 5 0 0110 0m-7 0 1.5 1.5 3-3" stroke="#ffbf73" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">Actions</text>
+    </g>
+<g transform="translate(256 456)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#9bdc7e" fill-opacity=".04" stroke="#9bdc7e" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M5 4h17l-3 16H2zM9 8l4 4-6 4m6 0h3" stroke="#9bdc7e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">PowerShell</text>
+    </g>
+<g transform="translate(416 456)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#50ffcd" fill-opacity=".04" stroke="#50ffcd" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M3 4q7 4 15 0v6q0 8-7.5 11Q3 18 3 10zM6 10h2m5 0h2m-7 4q3 4 6 0m7-6v5l-2 4" stroke="#50ffcd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">Playwright</text>
+    </g>
+<g transform="translate(96 562)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#b192ff" fill-opacity=".04" stroke="#b192ff" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M3 9q9-10 18 0M6 12q6-7 12 0M9 15q3-4 6 0M13 19a1 1 0 11-2 0 1 1 0 012 0" stroke="#b192ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">UniFi</text>
+    </g>
+<g transform="translate(256 562)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#ff72b6" fill-opacity=".04" stroke="#ff72b6" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M2 19h20M5 15V9m5 6V4m5 11V7m5 8v-4" stroke="#ff72b6" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">vnStat</text>
+    </g>
+<g transform="translate(416 562)">
+      <rect x="-72" y="-13" rx="12" width="144" height="92" fill="#60dfff" fill-opacity=".04" stroke="#60dfff" stroke-opacity=".24"/>
+      <path transform="translate(-19 0) scale(1.6)" fill="none" d="M9 2h6m-5 0v7L4 19q-1 3 2 3h12q3 0 2-3L14 9V2M8 14h8" stroke="#60dfff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="64" font-size="21">Testing</text>
+    </g></g>
+</svg>

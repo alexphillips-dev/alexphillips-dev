@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ebf2ff">
+  <title>ImpactGuard · v2026.12.18.02</title>
+  <rect x="1" y="1" width="998" height="62" rx="9" fill="#0b1122" stroke="#323d59" stroke-width="2"/>
+  <path d="M32 0V64" stroke="#60dfff" stroke-width="2" opacity=".48"/>
+  <circle cx="32" cy="32" r="14" fill="#60dfff" opacity=".12"/>
+  <circle cx="32" cy="32" r="6" fill="#60dfff"/>
+  <text x="62" y="40" font-size="23" font-weight="bold">ImpactGuard</text>
+  <text x="489" y="40" fill="#60dfff" font-size="21">v2026.12.18.02</text>
+  <text x="934" y="40" text-anchor="end" fill="#c2d1ee" font-size="21">Dec 18, 2026</text>
+  <path d="M955 39l16-16m-15 0h15v15" stroke="#60dfff" stroke-width="2.5" fill="none"/>
+</svg>
