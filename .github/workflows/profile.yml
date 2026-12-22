@@ -1,0 +1,37 @@
+name: Refresh GitHub profile
+
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+
+jobs:
+  refresh:
+    if: github.repository == 'alexphillips-dev/alexphillips-dev' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node --test scripts/refresh.test.mjs
+      - run: node scripts/refresh.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save changed images and accessible descriptions
+        run: |
+          git add -- assets/*.svg README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public GitHub stats and project releases"
+          git push

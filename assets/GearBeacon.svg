@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="156" viewBox="0 0 396 156" font-family="Arial, Helvetica, sans-serif">
+  <title>GearBeacon</title>
+  <defs>
+    <radialGradient id="tint" cx="0" cy="0" r=".8">
+      <stop stop-color="#ff72b6" stop-opacity=".1"/><stop offset="1" stop-color="#ff72b6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".75" y=".75" width="394.5" height="154.5" rx="14" fill="#0d1324" stroke="#343d58" stroke-width="1.5"/>
+  <rect x="1" y="1" width="394" height="154" rx="14" fill="url(#tint)"/>
+  <rect x="18" y="16" width="36" height="36" rx="9" fill="#ff72b6" fill-opacity=".09" stroke="#ff72b6" stroke-opacity=".32"/>
+  <path transform="translate(24 22) scale(1)" d="M5.5 4a10 10 0 000 15M18.5 4a10 10 0 010 15M8.5 7.5a5 5 0 000 8M15.5 7.5a5 5 0 010 8M14 11.5a2 2 0 11-4 0 2 2 0 014 0M12 14v7" stroke="#ff72b6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="66" y="41" fill="#f4f7ff" font-size="20" font-weight="bold">GearBeacon</text>
+  <path d="M360 40l13-13m-12 0h12v12" stroke="#ff72b6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-size="16.5" fill="#c4cfe2">
+    <text x="20" y="78">Watch Ubiquiti stock and prices across</text>
+    <text x="20" y="100">regions. Get an alert when gear returns.</text>
+  </g>
+  <circle cx="25" cy="130" r="4.5" fill="#ff72b6"/>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14">
+    <text x="38" y="135" fill="#b6c4da">JavaScript</text>
+    <path transform="translate(304 122) scale(0.67)" d="M3 3h9l10 10-9 9L3 12zM9 7.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0" stroke="#ff72b6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="376" y="135" text-anchor="end" fill="#ff72b6">v1.4.5</text>
+  </g>
+</svg>

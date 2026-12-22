@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#080b1e"/>
+      <stop offset=".47" stop-color="#271953"/>
+      <stop offset=".76" stop-color="#993a9d"/>
+      <stop offset="1" stop-color="#0a1021"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ff5855" stop-opacity=".9"/>
+      <stop offset=".52" stop-color="#ff3378" stop-opacity=".39"/>
+      <stop offset="1" stop-color="#eb1484" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff597"/>
+      <stop offset=".32" stop-color="#ffad6c"/>
+      <stop offset=".65" stop-color="#ff549a"/>
+      <stop offset="1" stop-color="#fc20ba"/>
+    </linearGradient>
+    <clipPath id="stripes">
+      <path d="M644 46h214v69H644z M644 117h214v14H644z M644 134h214v12H644z M644 150h214v11H644z M644 166h214v9H644z M644 181h214v7H644z M644 195h214v6H644z M644 209h214v4H644z M644 222h214v3H644z"/>
+    </clipPath>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#713783"/>
+      <stop offset=".13" stop-color="#351960"/>
+      <stop offset=".5" stop-color="#151039"/>
+      <stop offset="1" stop-color="#060c22"/>
+    </linearGradient>
+    <linearGradient id="grid">
+      <stop stop-color="#512bbb"/><stop offset=".54" stop-color="#9651fc"/>
+      <stop offset=".75" stop-color="#ff78ca"/><stop offset="1" stop-color="#7752e8"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#070c19"/><stop offset=".41" stop-color="#080d1c" stop-opacity=".98"/>
+      <stop offset=".665" stop-color="#080b1e" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stars" width="211" height="109" patternUnits="userSpaceOnUse">
+      <path stroke="#e8dbff" opacity=".8" d="M12 17h1.5m29 65h1M91 21h1m97 43h1M132 10h1M69 90h1M54 60h2M146 89h1"/>
+      <circle cx="116" cy="46" r="1.15" fill="#a09fff"/>
+      <circle cx="178" cy="31" r=".85" fill="#ff90db"/>
+      <path fill="#e4ebff" d="M32 30l.7 3.4 3.3.6-3.3.7L32 38l-.7-3.3L28 34l3.3-.6z"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0H4" stroke="#05081a" stroke-opacity=".25"/>
+    </pattern>
+    <linearGradient id="trail">
+      <stop stop-color="#ffdbff"/><stop offset="1" stop-color="#9c63ff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="ridge" stroke-linejoin="round">
+      <path fill="#151035" stroke="#a759ff" stroke-width="1.5" d="M0 235V118l41 27 26-8 24 15 33-13 48 19 51-47 28 22 34-13 35 39 19-6 37 35 63-20 67 39 38 9 31 19z"/>
+      <g stroke="#8849df" stroke-width=".9" fill="none">
+        <path d="M0 141l43 19 28-6 21 12 36-9 50 15 47-40 30 19 31-12 37 33 18-5 41 31 55-19 70 35 41 10 27 11
+          M0 162l45 11 30-4 22 11 38-7 48 12 45-33 30 15 32-10 37 28 19-5 42 27 51-16 70 30 66 14
+          M0 183l50 5 29-2 25 9 39-6 47 8 42-26 30 11 33-6 36 22 20-4 42 20 48-11 75 25 59 7
+          M0 201l85-1 26 7 42-3 44 5 40-19 31 9 34-6 36 18 23-3 42 13 38-6 70 15 64 5
+          M0 216l217 5 26-11 32 5 35-4 35 11 26-1 39 8 32-3 66 8"/>
+        <path d="M41 145L62 235M67 137l31 98m-7-83 35 83m-2-96 45 96m3-77 54 77m-3-124 26 124m2-102 32 102m2-115 36 115m-1-76 35 76m-16-82 40 82m-3-47 50 47m13-67 11 67m56-28 23 28"/>
+      </g>
+    </g>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .meteor {animation: shoot 10s ease-out infinite}
+      .horizon {animation: drift 5s linear infinite}
+      .stars {animation: sparkle 4s ease-in-out infinite alternate}
+    }
+    @keyframes shoot {0%,62% {opacity:0} 64% {opacity:1} 74%,100% {transform:translate(-158px,69px);opacity:0}}
+    @keyframes drift {to {transform:translateY(1px) scaleY(1.5)}}
+    @keyframes sparkle {to {opacity:.52}}
+  </style>
+  <path fill="url(#sky)" d="M0 0H1000V320H0z"/>
+  <path class="stars" fill="url(#stars)" d="M0 0H1000V208H0z"/>
+  <path class="meteor" fill="url(#trail)" opacity="0" d="M908 66l88-38-85 39z"/>
+  <circle cx="750" cy="166" r="226" fill="url(#halo)"/>
+  <circle cx="750" cy="144" r="96" fill="url(#sun)" clip-path="url(#stripes)"/>
+  <path fill="#592372" d="M410 238v-79l115 33 41-19 20 8 44-23 60 42 19-5 21 21 16 4 43-28 16 6 72-51 130 38v53z"/>
+  <path fill="#32185b" d="M450 234l149-44 16 8 34-13 53 30 13-4 19 14 16-3 32-15 11 1 79-35 159 45v19z"/>
+  <use href="#ridge" transform="translate(250 17) scale(.85 .925)"/>
+  <use href="#ridge" transform="translate(1107 -56) scale(-.59 1.235)"/>
+  <path fill="url(#ground)" d="M0 234H1000V320H0z"/>
+  <g stroke="url(#grid)" fill="none" stroke-width="1" opacity=".9">
+    <path d="M0 234H1000 M740 234L74 320M741 234L194 320M742 234L300 320M743 234L394 320M744 234L475 320M745 234L542 320M746 234L602 320M747 234L651 320M748 234L701 320M750 234V320M752 234L799 320M753 234L849 320M754 234L898 320M755 234L958 320M756 234L1025 320M757 234L1106 320M758 234L1200 320M759 234L1306 320M760 234L1426 320"/>
+    <g transform="translate(0 234)">
+      <path class="horizon" d="M0 0H1000M0 1H1000M0 2.5H1000M0 4.75H1000M0 8.125H1000M0 13.188H1000M0 20.78H1000M0 32.17H1000M0 49.26H1000M0 74.89H1000M0 113.33H1000"/>
+    </g>
+  </g>
+  <path fill="url(#scan)" d="M0 0H1000V320H0z"/>
+  <path fill="url(#shade)" d="M0 0H1000V320H0z"/>
+</svg>
