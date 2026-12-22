@@ -1,47 +1,302 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="329" viewBox="0 0 540 329" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ebf2ff">
-  <title>I’m Alex. I build tools for people who run their own servers. If you’ve ever hovered over Delete and wondered what still uses that folder, you’ll feel at home here.</title>
-  <rect x="1" y="1" width="538" height="327" rx="16" fill="#0b1122" stroke="#323d59" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="619" viewBox="0 0 540 619" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#f6e5df">
+  <title>Archive K-17. Fragment 356. The first sign of a successful transfer is the sudden recollection of a staircase in a house that never existed. At the bottom is a red telephone. The ringing stops the moment the shape of the receiver becomes clear enough to imagine lifting it. Sealed note. THE STAIRS LEAD TO A DESK.</title>
   <style>
     @media all {
-      .command {animation: type .45s steps(15) backwards}
-      .line {animation: print .24s ease-out backwards}
-      .cursor {animation: blink 1.3s step-end infinite}
-      .folder {animation: float 3.8s ease-in-out infinite}
-      .eyes {animation: wink 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-      .spark {animation: twinkle 2s ease-in-out infinite alternate}
+      .dial {animation:spin 87s infinite linear reverse}
+      .seal {animation:spin 63s infinite linear}
+      .plain {animation:resolve .63s steps(19) var(--delay) backwards}
+      .cipher {display:inline;animation:remove .63s steps(19) var(--delay) both}
+      .cipher text {opacity:0}
+      .first {animation:phase .16s steps(1) var(--delay)}
+      .second {animation:phase .16s steps(1) calc(var(--delay) + .16s)}
+      .third {animation:phase .31s steps(1) calc(var(--delay) + .32s)}
+      .wheel {animation:count steps(10,end) infinite}
+      .shutter {display:inline;animation:open 13s steps(1) infinite}
+      .sweep {animation:sweep 9s linear infinite}
+      .tear {animation:tear 14s steps(1) infinite}
+      .echo {animation:echo 14s steps(1) infinite}
     }
-    @keyframes type {from {clip-path:inset(0 100% 0 0) fill-box} to {clip-path:inset(0) fill-box}}
-    @keyframes print {from {opacity:0;transform:translateY(5px)}}
-    @keyframes blink {60% {opacity:0}}
-    @keyframes float {50% {transform:translateY(-8px)}}
-    @keyframes wink {0%,88%,96%,100% {transform:scaleY(1)} 92% {transform:scaleY(.16)}}
-    @keyframes twinkle {to {opacity:.25}}
+    @keyframes spin {to {transform:rotate(360deg)}}
+    @keyframes resolve {from {clip-path:inset(0 100% 0 0) fill-box} to {clip-path:inset(0) fill-box}}
+    @keyframes remove {from {clip-path:inset(0) fill-box} to {clip-path:inset(0 0 0 100%) fill-box}}
+    @keyframes phase {from {opacity:1} to {opacity:0}}
+    @keyframes count {to {transform:translateY(-260px)}}
+    @keyframes open {0%,54%,74%,100% {opacity:1} 53%,55%,73% {opacity:.4} 56% {opacity:0}}
+    @keyframes sweep {from {transform:translateY(-10%)} to {transform:translateY(110%)}}
+    @keyframes tear {0%,35%,77%,100% {transform:none} 34% {transform:translateX(5px)} 76.5% {transform:translateX(-3px)}}
+    @keyframes echo {0%,35%,77%,100% {opacity:0} 34%,76.5% {opacity:.6}}
   </style>
-  <g transform="translate(26 0)">
-    <text class="command" y="72" font-size="28" fill="#50ffcd">❯ <tspan fill="#f3f6ff">cat</tspan> <tspan fill="#b192ff">~/about.txt</tspan></text>
-    <path d="M0 116h488" stroke="#34415e"/>
-    <g font-size="23" fill="#d6e1f6">
-      <text class="line" y="157" style="animation-delay:450ms"><tspan fill="#50ffcd" font-weight="bold">I’m Alex.</tspan> I build tools for people</text>
-      <text class="line" y="191" style="animation-delay:560ms">who run their own servers.</text>
-      <text class="line" y="225" style="animation-delay:670ms">If you’ve ever hovered over <tspan fill="#ff72b6" font-weight="bold">Delete</tspan></text>
-      <text class="line" y="259" style="animation-delay:780ms">and wondered what still uses that</text>
-      <text class="line" y="293" style="animation-delay:890ms">folder, you’ll feel at home here.<tspan class="cursor" fill="#50ffcd"> ▌</tspan></text>
+  <defs>
+    <radialGradient id="aura"><stop stop-color="#76000e" stop-opacity=".54"/><stop offset="1" stop-color="#350109" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge"><stop stop-color="#5e0310"/><stop offset=".4" stop-color="#200207"/><stop offset="1" stop-color="#95091b"/></linearGradient>
+    <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#000" stroke-opacity=".48"/></pattern>
+    <pattern id="stripe" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-1 1L1-1M0 9L9 0M8 10L10 8" stroke="#680913" stroke-width="3"/></pattern>
+    <clipPath id="slice"><path d="M0 89h540v6H0zM0 447h540v4H0zM0 144h540v2H0z"/></clipPath>
+  </defs>
+  <rect width="100%" height="100%" rx="7" fill="#050304"/>
+  <rect x="2" y="2" width="536" height="615" rx="7" fill="none" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M2 30V2H30M510 2h28v28M2 589v28h28M510 617h28v-28" stroke="#f11b2c" stroke-width="3" fill="none"/>
+  <g id="signal" class="tear">
+    <g transform="translate(429 97) scale(0.55)" fill="none" stroke="#c20f23">
+    <circle r="185" fill="url(#aura)" stroke="none"/>
+    <path d="M-155 0H155M0-155V155M-110-110L110 110M110-110L-110 110" stroke="#571019" stroke-dasharray="2 6"/>
+    <circle r="130" stroke="#59101a"/>
+    <circle r="115" stroke="#8c1120" stroke-dasharray="2 5"/>
+    <g class="dial">
+      <path transform="rotate(0)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(6)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(12)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(18)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(24)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(30)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(36)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(42)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(48)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(54)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(60)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(66)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(72)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(78)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(84)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(90)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(96)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(102)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(108)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(114)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(120)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(126)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(132)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(138)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(144)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(150)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(156)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(162)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(168)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(174)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(180)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(186)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(192)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(198)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(204)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(210)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(216)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(222)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(228)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(234)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(240)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(246)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(252)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(258)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(264)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(270)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(276)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(282)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(288)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(294)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(300)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(306)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(312)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(318)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(324)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(330)" stroke-width="2" d="M0-125v11"/>
+<path transform="rotate(336)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(342)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(348)" stroke-width="1" d="M0-125v4"/>
+<path transform="rotate(354)" stroke-width="1" d="M0-125v4"/>
+      <circle r="138" stroke-dasharray="156 31 26 8 69 70" stroke-width="2"/>
+      <path d="M-7-144L0-135L7-144ZM137-4h8v8h-8z" fill="#ff343e"/>
+    </g>
+    <g class="seal" stroke-width="2">
+      <circle r="102" stroke="#ff2737" stroke-dasharray="130 17 42 8"/>
+      <path d="M0-110 95 55H-95ZM0 110-95-55H95Z" stroke="#801321"/>
+      <path d="M0-106 66-22 0 100-66-22ZM0-87 44-15 0 63-44-15Z" stroke="#ff343e"/>
+      <path d="M-66-22 0 10 66-22M-82 33 0-10 82 33M0-105V102" stroke="#fa182b"/>
+      <circle r="78" stroke-dasharray="1 5" stroke-width="5"/>
+      <g transform="rotate(0)"><circle cy="-102" r="6" fill="#080203"/><circle cy="-102" r="2" fill="#ff4050"/></g>
+<g transform="rotate(120)"><circle cy="-102" r="6" fill="#080203"/><circle cy="-102" r="2" fill="#ff4050"/></g>
+<g transform="rotate(240)"><circle cy="-102" r="6" fill="#080203"/><circle cy="-102" r="2" fill="#ff4050"/></g>
+    </g>
+    <path d="M-58 0Q0-48 58 0Q0 48-58 0Z" fill="#090204" stroke="#ff2537" stroke-width="2.4"/>
+    <circle r="20" stroke="#a81021" stroke-width="3"/>
+    <circle r="12" fill="#de0b21"/>
+    <path d="M0-14Q-7 0 0 14Q7 0 0-14" fill="#140003" stroke="none"/>
+    <circle cx="-5" cy="-6" r="3" fill="#fff1e1" stroke="none"/>
+  </g>
+    <g transform="translate(26 49)">
+      <path d="M0-15h7V0H0zM11-15h4V0h-4zM20-15h3V0h-3z" fill="#d90920"/>
+      <text x="37" font-size="19" letter-spacing="2.4" fill="#ff343e">K-17   /   ARCHIVE</text>
+      <text y="49" font-size="36" font-weight="bold" letter-spacing="1">FRAGMENT <tspan fill="#ff2338">356</tspan></text>
+      <text y="87" fill="#82202a" font-size="17" letter-spacing="1.5">03:17:11Z  //  12-22  //  Ø</text>
+    </g>
+    <path d="M26 171h488" stroke="#6b111c"/>
+    <g transform="translate(26 221)" font-size="23" style="--delay:80ms">
+    <text class="plain">The first sign of a successful</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">9%+ =?/Z? X709 Z| % +%9K07%?97</text>
+      <text class="second">|/+ /+1/+ Z|Z/ 7# | 7??9K%V/++</text>
+      <text class="third">7?? =#%X| ?K91 =0 Z |+1:%0V/9K</text>
     </g>
   </g>
-  <g transform="translate(390 17) scale(.69)">
-    <ellipse cx="73" cy="126" rx="57" ry="5" fill="#28254e"/>
-    <path class="spark" fill="#ff72b6" d="M-7 32h5v-6h5v6h6v5H3v6h-5v-6h-5zM131 2h5v-6h5v6h6v5h-6v6h-5V7h-5z"/>
-    <path class="spark" style="animation-delay:-1.5s" fill="#60dfff" d="M145 88h4v-5h4v5h5v4h-5v5h-4v-5h-4zM86 1h6v6h-6z"/>
-    <g class="folder">
-      <path fill="#b192ff" d="M12 19h6v-6h45v6h7v7h54v6h7v68H12z"/>
-      <path fill="#6452b5" d="M18 21h40v6h6v6h60v60H18z"/>
-      <path fill="#e7e0ff" d="M27 39h92v41H27z"/>
-      <path fill="#248f99" d="M10 55h123v52h-6v6H16v-6h-6z"/>
-      <path fill="#50ffcd" d="M10 52h6v-6h111v6h6v48h-6v6H16v-6h-6z"/>
-      <path fill="#baffef" d="M16 51h111v5H16z"/>
-      <path class="eyes" fill="#13223b" d="M42 68h10v15H42zM91 68h10v15H91z"/>
-      <path fill="#13223b" d="M61 83h6v5h10v-5h6v6h-5v4H66v-4h-5z"/>
-      <path fill="#ff80af" d="M28 84h11v6H28zM104 84h11v6h-11z"/>
+  <g transform="translate(26 255)" font-size="23" style="--delay:195ms">
+    <text class="plain">transfer is the sudden</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">%K7V|0|V #V 011 Z=%:9?</text>
+      <text class="second">=%X7Z7/V ?+ 7|K /ZX#/9</text>
+      <text class="third">=1?/%?KV #| =X9 #|/#X/</text>
     </g>
   </g>
+  <g transform="translate(26 289)" font-size="23" style="--delay:310ms">
+    <text class="plain">recollection of a staircase in a</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">0/9XK/K|:%#X ?K ? ?+|7=1?:Z +? 0</text>
+      <text class="second">?X%#9#XZ/X=# |/ X 1X+#+/V#7 X7 V</text>
+      <text class="third">079=V0V%:KK= V: 9 ?=??#X#:= K% V</text>
+    </g>
+  </g>
+  <g transform="translate(26 323)" font-size="23" style="--delay:425ms">
+    <text class="plain">house that never existed. At the</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">1:9=+ :1:+ :719+ 7%|#Z7/1 90 #1|</text>
+      <text class="second">|++?/ ?K%7 VXV|? %X7+7X+/ +K #19</text>
+      <text class="third">#|7ZV 9+/1 Z=/0= ZKXVVX#X +9 97?</text>
+    </g>
+  </g>
+  <g transform="translate(26 357)" font-size="23" style="--delay:540ms">
+    <text class="plain">bottom is a red telephone. The</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">0?%K/| =/ K 11| :??0177VX1 Z:=</text>
+      <text class="second">99::/1 ?# ? 7=? ??10Z:Z/09 /X7</text>
+      <text class="third">/+?%K+ 0: Z V+: 7?Z/K?1:Z| +=9</text>
+    </g>
+  </g>
+  <g transform="translate(26 391)" font-size="23" style="--delay:655ms">
+    <text class="plain">ringing stops the moment the shape</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">V|#|0#| VK?7Z :|# K90%9+ X++ K%%#%</text>
+      <text class="second">7/7:%=| /KV+X +9# +VK1/% 99/ |1ZK+</text>
+      <text class="third">#K#V7?K |:=:0 #:: :10#/1 97Z ?%+07</text>
+    </g>
+  </g>
+  <g transform="translate(26 425)" font-size="23" style="--delay:770ms">
+    <text class="plain">of the receiver becomes clear</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">V+ /|/ +7V+%Z00 /|KV90/ 00#=7</text>
+      <text class="second">KV X/| K:K+K?|| :K7ZKK# #?%X#</text>
+      <text class="third">9K 99= 1X%9:+#V /VK:9+1 %=0#K</text>
+    </g>
+  </g>
+  <g transform="translate(26 459)" font-size="23" style="--delay:885ms">
+    <text class="plain">enough to imagine lifting it.</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">K#:=Z0 1| ?/|09#V 7+Z7=#/ KK9</text>
+      <text class="second">|1:7+V 0K K=V?X/X #9#Z+K: 91:</text>
+      <text class="third">?Z7%X# #/ X:+|X1? #/+Z7|+ 1V|</text>
+    </g>
+  </g>
+    <!-- carrier idle -->
+  </g>
+  <g class="echo" opacity="0" clip-path="url(#slice)"><use href="#signal" x="-16"/></g>
+  <path d="M26 495h488" stroke="#5e0d1a"/>
+  <g transform="translate(26 530)">
+    <text font-size="19" fill="#c5404b">[318]</text>
+    <text font-size="20" x="80" fill="#ff7579">THE STAIRS LEAD TO A DESK</text>
+    <g class="shutter" display="none">
+      <rect x="76" y="-18" width="320.5" height="22" fill="#260005"/>
+      <rect x="76" y="-18" width="320.5" height="22" fill="url(#stripe)"/>
+    </g>
+  </g>
+  <text x="26" y="586" font-size="16" fill="#a12a36" letter-spacing="1.1">INTEGRITY / UNKNOWN</text>
+  <g transform="translate(354 586)" fill="#fd3645" font-size="23">
+    <path fill="#a41120" d="M-25-8h7v7h-7z"/>
+    <text x="0">8</text>
+<text x="16">2</text>
+<text x="32">9</text>
+<text x="48">4</text>
+<svg x="64" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:1000000s;animation-delay:-93169s">
+          <text y="21">2</text>
+<text y="47">3</text>
+<text y="73">4</text>
+<text y="99">5</text>
+<text y="125">6</text>
+<text y="151">7</text>
+<text y="177">8</text>
+<text y="203">9</text>
+<text y="229">0</text>
+<text y="255">1</text>
+        </g>
+      </svg>
+<svg x="80" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:100000s;animation-delay:-3169s">
+          <text y="21">9</text>
+<text y="47">0</text>
+<text y="73">1</text>
+<text y="99">2</text>
+<text y="125">3</text>
+<text y="151">4</text>
+<text y="177">5</text>
+<text y="203">6</text>
+<text y="229">7</text>
+<text y="255">8</text>
+        </g>
+      </svg>
+<svg x="96" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:10000s;animation-delay:-169s">
+          <text y="21">3</text>
+<text y="47">4</text>
+<text y="73">5</text>
+<text y="99">6</text>
+<text y="125">7</text>
+<text y="151">8</text>
+<text y="177">9</text>
+<text y="203">0</text>
+<text y="229">1</text>
+<text y="255">2</text>
+        </g>
+      </svg>
+<svg x="112" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:1000s;animation-delay:-69s">
+          <text y="21">1</text>
+<text y="47">2</text>
+<text y="73">3</text>
+<text y="99">4</text>
+<text y="125">5</text>
+<text y="151">6</text>
+<text y="177">7</text>
+<text y="203">8</text>
+<text y="229">9</text>
+<text y="255">0</text>
+        </g>
+      </svg>
+<svg x="128" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:100s;animation-delay:-9s">
+          <text y="21">6</text>
+<text y="47">7</text>
+<text y="73">8</text>
+<text y="99">9</text>
+<text y="125">0</text>
+<text y="151">1</text>
+<text y="177">2</text>
+<text y="203">3</text>
+<text y="229">4</text>
+<text y="255">5</text>
+        </g>
+      </svg>
+<svg x="144" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:10s;animation-delay:-0s">
+          <text y="21">9</text>
+<text y="47">0</text>
+<text y="73">1</text>
+<text y="99">2</text>
+<text y="125">3</text>
+<text y="151">4</text>
+<text y="177">5</text>
+<text y="203">6</text>
+<text y="229">7</text>
+<text y="255">8</text>
+        </g>
+      </svg>
+  </g>
+  <rect width="100%" height="100%" fill="url(#scan)"/>
+  <rect class="sweep" y="-4" width="100%" height="4" fill="#f11b2c" opacity=".08"/>
 </svg>

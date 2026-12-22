@@ -7,14 +7,14 @@
 </picture>
 <!-- /terminal -->
 
-## `~/about`
+## `~/archive`
 
 <!-- about -->
 <picture>
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="I’m Alex. I build tools for people who run their own servers. If you’ve ever hovered over Delete and wondered what still uses that folder, you’ll feel at home here.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 356. The first sign of a successful transfer is the sudden recollection of a staircase in a house that never existed. At the bottom is a red telephone. The ringing stops the moment the shape of the receiver becomes clear enough to imagine lifting it. Sealed note. THE STAIRS LEAD TO A DESK.">
 </picture>
 <!-- /about -->
 

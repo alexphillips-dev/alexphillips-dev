@@ -2,13 +2,15 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { card, header, projects, escapeText } from './art.mjs';
 import { collect, summarize, owner } from './github.mjs';
-import { about, aboutText, analytics, contributions, formatDate, projectName, releaseRow, stack, stackAlt } from './panels.mjs';
+import { analytics, contributions, formatDate, projectName, releaseRow, stack, stackAlt } from './panels.mjs';
+import { archive } from './archive/art.mjs';
+import { recordFor } from './archive/calendar.mjs';
 import { homelab, footer } from './homelab.mjs';
 
 const root = new URL('../', import.meta.url);
 const profile = `https://github.com/${owner}`;
 
-export function render(readme, summary) {
+export function render(readme, summary, archiveDate = new Date()) {
   const {stats, featured, days, recent, timeline} = summary;
   const files = new Map();
   function replaceBlock(id, body) {
@@ -42,7 +44,8 @@ ${sources.join('\n')}
   const counts = Object.entries(stats).map(([key,value]) => `${value} ${key}`).join(', ');
   replaceBlock('terminal', picture('terminal',
     `Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — ${counts}.`, m => header(stats,m)));
-  replaceBlock('about',picture('about',aboutText,about));
+  const record = recordFor(archiveDate);
+  replaceBlock('about',picture('about',record.alt,m=>archive(record,m)));
   const cards = projects.map(project => {
     const [repo, name, , , line1, line2] = project;
     const data = featured.get(repo);

@@ -4,6 +4,8 @@ import { readFileSync } from 'node:fs';
 import { buildState, collect, owner, summarize } from './github.mjs';
 import { render } from './refresh.mjs';
 import { projects } from './art.mjs';
+import { recordFor, transmissions } from './archive/calendar.mjs';
+import { archive, wrap } from './archive/art.mjs';
 
 const readme = readFileSync(new URL('../README.md', import.meta.url),'utf8');
 const now = Date.parse('2026-12-22T15:00:00Z');
@@ -69,19 +71,58 @@ test('abort before generating files if data or README sections are missing',asyn
   assert.throws(()=>summarize(raw),/Missing project/);
 });
 
-test('About keeps the full introduction in every size and motion preference',async()=>{
-  const files = render(readme,summarize(await collect(fixture,now)));
-  const block = files.get('README.md').split('<!-- about -->')[1].split('<!-- /about -->')[0];
-  const text = block.match(/alt="([^"]+)"/)[1];
-  assert.match(text,/^I’m Alex\..*Delete.*home here\.$/);
-  for (const suffix of ['', '-motion', '-mobile', '-mobile-motion']) {
-    const path = `assets/about${suffix}.svg`;
-    assert.ok(block.includes(path));
-    const svg = files.get(path);
-    const lines = [...svg.matchAll(/<text class="line"[^>]*>(.*?)<\/text>/g)];
-    const visible = lines.map(([,line]) => line.replace(/<[^>]*>/g,'').replace(' ▌','')).join(' ');
-    assert.equal(visible,text);
-    assert.equal(svg.includes('@keyframes float'),suffix.endsWith('-motion'));
+test('365 separate reports keep the same UTC dates through a leap year',()=>{
+  const entries = new Set();
+  for (let day=1;day<=365;day++) {
+    const item = recordFor(Date.UTC(2025,0,day));
+    entries.add(item.text);
+    assert.equal(Number(item.id),day);
+    assert.deepEqual(recordFor(`2024-${item.key}T23:59:59.999Z`),item);
+    assert.equal(Boolean(item.extra),transmissions.has(item.key));
+  }
+  assert.equal(entries.size,365);
+  const leap = recordFor('2028-02-29T00:00:00Z');
+  assert.equal(leap.id,'000');
+  assert.equal(leap.text,transmissions.get('02-29'));
+  assert.ok(!entries.has(leap.text));
+  assert.equal(recordFor('2028-02-29T19:00:00-05:00').id,'060');
+  assert.equal(recordFor('2026-12-31T23:59:59Z').id,'365');
+  assert.equal(recordFor('2027-01-01T00:00:00Z').id,'001');
+});
+
+test('all archive bodies and intercepts fit their columns and retain every word',()=>{
+  for (let day=1;day<=366;day++) {
+    const entry = recordFor(Date.UTC(2024,0,day));
+    for (const mobile of [true,false]) {
+      const svg = archive(entry,mobile);
+      for (const [text,width] of [[entry.text,mobile?34:49],[entry.extra,mobile?34:69]]) {
+        if (!text) continue;
+        const lines = wrap(text,width);
+        assert.equal(lines.join(' '),text);
+        assert.ok(lines.every(line=>line.length<=width));
+      }
+      const visible = [...svg.matchAll(/<text class="plain">([^<]+)<\/text>/g)].map(m=>m[1]).join(' ');
+      assert.equal(visible,[entry.text,entry.extra].filter(Boolean).join(' '));
+      assert.equal(svg.includes('/// INTERCEPT'),Boolean(entry.extra));
+      assert.ok(entry.note.length<=31);
+    }
+  }
+});
+
+test('daily rotation changes only the archive and always supplies static variants',async()=>{
+  const data = summarize(await collect(fixture,now));
+  const today = render(readme,data,now);
+  const tomorrow = render(readme,data,now+86400000);
+  const changed = [...today.keys()].filter(k=>today.get(k)!==tomorrow.get(k));
+  assert.deepEqual(changed.sort(),['README.md','assets/about-mobile-motion.svg','assets/about-mobile.svg',
+    'assets/about-motion.svg','assets/about.svg']);
+  assert.ok(today.get('README.md').includes(recordFor(now).alt));
+  for (const path of changed.filter(k=>k.endsWith('.svg'))) {
+    const svg = today.get(path);
+    assert.ok(today.get('README.md').includes(path));
+    for (const animation of ['spin','resolve','phase','open','sweep','count','tear']) {
+      assert.equal(svg.includes('@keyframes '+animation),path.endsWith('-motion.svg'));
+    }
   }
 });
 
@@ -89,7 +130,7 @@ test('render accessible cards, escaped release links, responsive variants and a 
   const data = summarize(await collect(fixture,now));
   data.featured.get('GearBeacon').tag = 'v2<&"';
   data.timeline[0].tag = 'v2/<&"';
-  const files = render(readme+'\nPersonal text\n',data);
+  const files = render(readme+'\nPersonal text\n',data,now);
   const result = files.get('README.md');
   assert.match(result,/Personal text/);
   assert.match(result,/v2&lt;&amp;&quot;/);
@@ -104,5 +145,5 @@ test('render accessible cards, escaped release links, responsive variants and a 
     assert.equal(svg.includes('@keyframes'),path.endsWith('-motion.svg'),path);
     assert.doesNotMatch(svg,/<script|<foreignObject|href="https?:/);
   }
-  assert.deepEqual(render(result,data),files);
+  assert.deepEqual(render(result,data,now),files);
 });
