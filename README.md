@@ -96,7 +96,7 @@
 <!-- activity -->
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="505 public commit contributions and 75 stable releases from 2026-06-28 to 2026-12-22. 1,048 all-time stable asset downloads. Language shares by bytes — JavaScript 67.4%, PHP 11.9%, Go 6.1%, CSS 5.1%, Other 9.5%.">
+  <img width="100%" src="./assets/analytics.svg" alt="506 public commit contributions and 75 stable releases from 2026-06-28 to 2026-12-22. 1,048 all-time stable asset downloads. Language shares by bytes — JavaScript 67.4%, PHP 11.9%, Go 6.1%, CSS 5.1%, Other 9.5%.">
 </picture>
 
 <picture>
