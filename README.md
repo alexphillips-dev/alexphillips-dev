@@ -14,7 +14,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 356. The first sign of a successful transfer is the sudden recollection of a staircase in a house that never existed. At the bottom is a red telephone. The ringing stops the moment the shape of the receiver becomes clear enough to imagine lifting it. Sealed note. THE STAIRS LEAD TO A DESK.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 357. The operator's handbook contains one instruction for an occupied line. Leave the subscriber enough of the original voice to reassure the family. Sealed note. THE READER IS SOCKET 318.">
 </picture>
 <!-- /about -->
 
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="507 public commit contributions and 75 stable releases from 2026-06-28 to 2026-12-22. 1,048 all-time stable asset downloads. Language shares by bytes — JavaScript 67.5%, PHP 11.8%, Go 6.1%, CSS 5.1%, Other 9.5%.">
+  <img width="100%" src="./assets/analytics.svg" alt="507 public commit contributions and 75 stable releases from 2026-06-28 to 2026-12-23. 1,048 all-time stable asset downloads. Language shares by bytes — JavaScript 67.5%, PHP 11.8%, Go 6.1%, CSS 5.1%, Other 9.5%.">
 </picture>
 
 <picture>
