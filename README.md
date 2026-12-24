@@ -3,7 +3,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/terminal-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/terminal-motion.svg">
-  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 49 stars, 10 forks, 181 releases.">
+  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 49 stars, 10 forks, 182 releases.">
 </picture>
 <!-- /terminal -->
 
@@ -43,7 +43,7 @@
 </picture></a>
   <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus"><picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/Parity-Check-Tuning-Plus-motion.svg">
-  <img src="./assets/Parity-Check-Tuning-Plus.svg" alt="Parity Check Tuning Plus — Split parity checks into shorter runs and pause when disks get too hot. Python, v2026.12.22.02. 3 stars, 0 forks. Build status — No CI. Updated 2026-12-22.">
+  <img src="./assets/Parity-Check-Tuning-Plus.svg" alt="Parity Check Tuning Plus — Split parity checks into shorter runs and pause when disks get too hot. PHP, v2026.12.23.21. 3 stars, 0 forks. Build status — No CI. Updated 2026-12-24.">
 </picture></a>
   <a href="https://github.com/alexphillips-dev/Data-Volume-Monitor"><picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/Data-Volume-Monitor-motion.svg">
@@ -64,9 +64,9 @@
 </picture></h3>
 
 <p>
-  <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus/releases/tag/v2026.12.22.02"><picture>
+  <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus/releases/tag/v2026.12.23.21"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-1-mobile.svg">
-  <img width="100%" src="./assets/release-1.svg" alt="Parity Check Tuning Plus · v2026.12.22.02 · Dec 22, 2026 — Release notes">
+  <img width="100%" src="./assets/release-1.svg" alt="Parity Check Tuning Plus · v2026.12.23.21 · Dec 24, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/GearBeacon/releases/tag/v1.4.5"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-2-mobile.svg">
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="507 public commit contributions and 75 stable releases from 2026-06-28 to 2026-12-24. 1,049 all-time stable asset downloads. Language shares by bytes — JavaScript 67.5%, PHP 11.8%, Go 6.1%, CSS 5.1%, Other 9.5%.">
+  <img width="100%" src="./assets/analytics.svg" alt="528 public commit contributions and 76 stable releases from 2026-06-28 to 2026-12-24. 1,061 all-time stable asset downloads. Language shares by bytes — JavaScript 65.9%, PHP 13.0%, Go 5.9%, CSS 4.9%, Other 10.4%.">
 </picture>
 
 <picture>
@@ -126,7 +126,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/homelab-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/homelab-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/homelab-motion.svg">
-  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Parity Check Tuning Plus on Dec 22, 2026, GearBeacon on Dec 21, 2026, Teams Always Green on Dec 21, 2026.">
+  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Parity Check Tuning Plus on Dec 24, 2026, GearBeacon on Dec 21, 2026, Teams Always Green on Dec 21, 2026.">
 </picture>
 <!-- /homelab -->
 
