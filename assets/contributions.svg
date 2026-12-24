@@ -185,6 +185,7 @@
 <rect x="600" y="24" width="20" height="20" rx="1" fill="#ff9395"><title>2026-12-21 · 12</title></rect>
 <rect x="600" y="48" width="20" height="20" rx="1" fill="#f1293a"><title>2026-12-22 · 9</title></rect>
 <rect x="600" y="72" width="20" height="20" rx="1" fill="#281015"><title>2026-12-23 · 0</title></rect>
+<rect x="600" y="96" width="20" height="20" rx="1" fill="#281015"><title>2026-12-24 · 0</title></rect>
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
       <path class="snake" display="none" d="M10 10V154H34V10H58V154H82V10H106V154H130V10H154V154H178V10H202V154H226V10H250V154H274V10H298V154H322V10H346V154H370V10H394V154H418V10H442V154H466V10H490V154H514V10H538V154H562V10H586V154H610V10" stroke="#750613" stroke-width="8" stroke-dasharray="125 5000" style="animation-delay:-0s"/>
 <path class="snake" display="none" d="M10 10V154H34V10H58V154H82V10H106V154H130V10H154V154H178V10H202V154H226V10H250V154H274V10H298V154H322V10H346V154H370V10H394V154H418V10H442V154H466V10H490V154H514V10H538V154H562V10H586V154H610V10" stroke="#ff001a" stroke-width="10" stroke-dasharray="78 5000" style="animation-delay:-0.28s"/>
@@ -193,7 +194,7 @@
     </g>
   </g>
   <g font-size="19" fill="#cfaeaa">
-    <text x="26" y="269">Jun 28, 2026 – Dec 23, 2026</text>
+    <text x="26" y="269">Jun 28, 2026 – Dec 24, 2026</text>
     <text x="415" y="269">Less</text>
     <rect x="472" y="253" width="18" height="18" rx="1" fill="#281015"/>
 <rect x="495" y="253" width="18" height="18" rx="1" fill="#67101b"/>

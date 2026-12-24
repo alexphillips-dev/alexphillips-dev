@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="517" viewBox="0 0 540 517" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#f6e5df">
-  <title>Archive K-17. Fragment 357. The operator's handbook contains one instruction for an occupied line. Leave the subscriber enough of the original voice to reassure the family. Sealed note. THE READER IS SOCKET 318.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="551" viewBox="0 0 540 551" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#f6e5df">
+  <title>Archive K-17. Fragment 358. At midnight the exchange connected every empty place at every dinner table in the county. For the first time since the flood the living were able to hear how hungry the dead had become. Sealed note. VALE HAS FOUND RELIEF.</title>
   <defs>
     <radialGradient id="aura"><stop stop-color="#76000e" stop-opacity=".54"/><stop offset="1" stop-color="#350109" stop-opacity="0"/></radialGradient>
     <linearGradient id="edge"><stop stop-color="#5e0310"/><stop offset=".4" stop-color="#200207"/><stop offset="1" stop-color="#95091b"/></linearGradient>
     <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#000" stroke-opacity=".48"/></pattern>
     <pattern id="stripe" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-1 1L1-1M0 9L9 0M8 10L10 8" stroke="#680913" stroke-width="3"/></pattern>
-    <clipPath id="slice"><path d="M0 89h540v6H0zM0 345h540v4H0zM0 144h540v2H0z"/></clipPath>
+    <clipPath id="slice"><path d="M0 89h540v6H0zM0 379h540v4H0zM0 144h540v2H0z"/></clipPath>
   </defs>
   <rect width="100%" height="100%" rx="7" fill="#050304"/>
-  <rect x="2" y="2" width="536" height="513" rx="7" fill="none" stroke="url(#edge)" stroke-width="3"/>
-  <path d="M2 30V2H30M510 2h28v28M2 487v28h28M510 515h28v-28" stroke="#f11b2c" stroke-width="3" fill="none"/>
+  <rect x="2" y="2" width="536" height="547" rx="7" fill="none" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M2 30V2H30M510 2h28v28M2 521v28h28M510 549h28v-28" stroke="#f11b2c" stroke-width="3" fill="none"/>
   <g id="signal" class="tear">
     <g transform="translate(429 97) scale(0.55)" fill="none" stroke="#c20f23">
     <circle r="185" fill="url(#aura)" stroke="none"/>
@@ -99,71 +99,79 @@
     <g transform="translate(26 49)">
       <path d="M0-15h7V0H0zM11-15h4V0h-4zM20-15h3V0h-3z" fill="#d90920"/>
       <text x="37" font-size="19" letter-spacing="2.4" fill="#ff343e">K-17   /   ARCHIVE</text>
-      <text y="49" font-size="36" font-weight="bold" letter-spacing="1">FRAGMENT <tspan fill="#ff2338">357</tspan></text>
-      <text y="87" fill="#82202a" font-size="17" letter-spacing="1.5">03:17:11Z  //  12-23  //  Ø</text>
+      <text y="49" font-size="36" font-weight="bold" letter-spacing="1">FRAGMENT <tspan fill="#ff2338">358</tspan></text>
+      <text y="87" fill="#82202a" font-size="17" letter-spacing="1.5">03:17:11Z  //  12-24  //  Ø</text>
     </g>
     <path d="M26 171h488" stroke="#6b111c"/>
     <g transform="translate(26 221)" font-size="23" style="--delay:80ms">
-    <text class="plain">The operator's handbook contains</text>
+    <text class="plain">At midnight the exchange connected</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">9/% 77?X/#7#0/ +=K+%%=X X0=7#Z/7</text>
-      <text class="second">+1? VZK%=:|VX7 K0X|+=#% VVV%Z/?X</text>
-      <text class="third">#=1 K#K0|:X9K: VK:Z%:0| 1X=7+|%V</text>
+      <text class="first">9K +Z%#0=%0 V%X 17=Z09|+ 9K/1?V:7:</text>
+      <text class="second">Z9 0/9+7%9: 1Z% VKV0XX=K V=V?#77|7</text>
+      <text class="third">%= KX//0VKZ #?% 1VK?:?9+ 7==01%Z:=</text>
     </g>
   </g>
-  <g transform="translate(26 255)" font-size="23" style="--delay:264ms">
-    <text class="plain">one instruction for an occupied</text>
+  <g transform="translate(26 255)" font-size="23" style="--delay:233ms">
+    <text class="plain">every empty place at every dinner</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">=K9 %//%V#KX7+0 =X1 |+ #|19?Z#9</text>
-      <text class="second">#+K K?7V+/=10?V +1# V| 0X1|=X?:</text>
-      <text class="third">/X? #=#ZZ0?77?0 :+/ =7 +7Z1:V%9</text>
+      <text class="first">?K?=? ?K7#= 01/:X :/ ?=:%| ?+|#|0</text>
+      <text class="second">ZV9=Z VV1%0 |0|?K Z+ 7V%XX V0?XX=</text>
+      <text class="third">9/+=X K:1|V =KV79 %+ Z%XXZ 0771%V</text>
     </g>
   </g>
-  <g transform="translate(26 289)" font-size="23" style="--delay:448ms">
-    <text class="plain">line. Leave the subscriber enough</text>
+  <g transform="translate(26 289)" font-size="23" style="--delay:387ms">
+    <text class="plain">table in the county. For the first</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">+%:#: 19=K? 0ZV +Z=:VZV0|K 7#?VZ+</text>
-      <text class="second">00X77 V79=K |K% Z:V|:=?//| 0/Z9=X</text>
-      <text class="third">X=#V# K?K|K #7# Z:=7//|=/X ?0K70V</text>
+      <text class="first">#0KK: +: |K1 9VVVV09 +X# #0# %=|=?</text>
+      <text class="second">V#0+9 :1 %1? Z:V9?1| ZV# V90 VV+VX</text>
+      <text class="third">0++X+ /| #|| 7%ZK%1? 9#% :XZ ==VZ:</text>
     </g>
   </g>
-  <g transform="translate(26 323)" font-size="23" style="--delay:632ms">
-    <text class="plain">of the original voice to reassure</text>
+  <g transform="translate(26 323)" font-size="23" style="--delay:540ms">
+    <text class="plain">time since the flood the living</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">7| =?9 7X|%??#9 =+1?+ 0/ %00V7|97</text>
-      <text class="second">ZK /%V =0999?/Z 99K01 7+ ZK7:#/K?</text>
-      <text class="third">:X %+V V+VV9/=0 0#+X7 ZZ K19#:K?Z</text>
+      <text class="first">:X:V V0/%1 =7: =+Z7+ 97+ V:?V/9</text>
+      <text class="second">%#7V |V?9+ V?X K##+? %|V K%|7XX</text>
+      <text class="third">10?0 K7XZ/ :K1 K#Z/7 ZKZ Z/#1=X</text>
     </g>
   </g>
-  <g transform="translate(26 357)" font-size="23" style="--delay:816ms">
-    <text class="plain">the family.</text>
+  <g transform="translate(26 357)" font-size="23" style="--delay:693ms">
+    <text class="plain">were able to hear how hungry the</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">70X X1K/0V/</text>
-      <text class="second">|=: 1=#1%X%</text>
-      <text class="third">V7| /XXZ+KZ</text>
+      <text class="first">=|#0 =X/7 K: #%#+ 7#: ==#=11 #:9</text>
+      <text class="second">Z7?/ |?%7 =| 9?#% %%V %7|==7 =//</text>
+      <text class="third">70/: 1Z10 1# :V7% KV/ VV11|# ?K=</text>
+    </g>
+  </g>
+  <g transform="translate(26 391)" font-size="23" style="--delay:847ms">
+    <text class="plain">dead had become.</text>
+    <g display="none" class="cipher" fill="#e73340">
+      <text class="first">7=?/ VZ# +Z1%7:|</text>
+      <text class="second">91#9 /:: =9X/1X?</text>
+      <text class="third">7K0# #0V K0|1==Z</text>
     </g>
   </g>
     <!-- carrier idle -->
   </g>
   <g class="echo" opacity="0" clip-path="url(#slice)"><use href="#signal" x="-16"/></g>
-  <path d="M26 393h488" stroke="#5e0d1a"/>
-  <g transform="translate(26 428)">
+  <path d="M26 427h488" stroke="#5e0d1a"/>
+  <g transform="translate(26 462)">
     <text font-size="19" fill="#c5404b">[318]</text>
-    <text font-size="20" x="80" fill="#ff7579">THE READER IS SOCKET 318</text>
+    <text font-size="20" x="80" fill="#ff7579">VALE HAS FOUND RELIEF</text>
     <g class="shutter" display="none">
-      <rect x="76" y="-18" width="308" height="22" fill="#260005"/>
-      <rect x="76" y="-18" width="308" height="22" fill="url(#stripe)"/>
+      <rect x="76" y="-18" width="270.5" height="22" fill="#260005"/>
+      <rect x="76" y="-18" width="270.5" height="22" fill="url(#stripe)"/>
     </g>
   </g>
-  <text x="26" y="484" font-size="16" fill="#a12a36" letter-spacing="1.1">INTEGRITY / UNKNOWN</text>
-  <g transform="translate(354 484)" fill="#fd3645" font-size="23">
+  <text x="26" y="518" font-size="16" fill="#a12a36" letter-spacing="1.1">INTEGRITY / UNKNOWN</text>
+  <g transform="translate(354 518)" fill="#fd3645" font-size="23">
     <path fill="#a41120" d="M-25-8h7v7h-7z"/>
     <text x="0">8</text>
 <text x="16">2</text>
 <text x="32">9</text>
 <text x="48">4</text>
 <svg x="64" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:1000000s;animation-delay:-93486s">
+        <g class="wheel" style="animation-duration:1000000s;animation-delay:-93803s">
           <text y="21">2</text>
 <text y="47">3</text>
 <text y="73">4</text>
@@ -177,7 +185,7 @@
         </g>
       </svg>
 <svg x="80" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:100000s;animation-delay:-3486s">
+        <g class="wheel" style="animation-duration:100000s;animation-delay:-3803s">
           <text y="21">9</text>
 <text y="47">0</text>
 <text y="73">1</text>
@@ -191,7 +199,7 @@
         </g>
       </svg>
 <svg x="96" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:10000s;animation-delay:-486s">
+        <g class="wheel" style="animation-duration:10000s;animation-delay:-803s">
           <text y="21">3</text>
 <text y="47">4</text>
 <text y="73">5</text>
@@ -205,21 +213,7 @@
         </g>
       </svg>
 <svg x="112" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:1000s;animation-delay:-86s">
-          <text y="21">4</text>
-<text y="47">5</text>
-<text y="73">6</text>
-<text y="99">7</text>
-<text y="125">8</text>
-<text y="151">9</text>
-<text y="177">0</text>
-<text y="203">1</text>
-<text y="229">2</text>
-<text y="255">3</text>
-        </g>
-      </svg>
-<svg x="128" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:100s;animation-delay:-6s">
+        <g class="wheel" style="animation-duration:1000s;animation-delay:-3s">
           <text y="21">8</text>
 <text y="47">9</text>
 <text y="73">0</text>
@@ -232,18 +226,32 @@
 <text y="255">7</text>
         </g>
       </svg>
+<svg x="128" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:100s;animation-delay:-3s">
+          <text y="21">0</text>
+<text y="47">1</text>
+<text y="73">2</text>
+<text y="99">3</text>
+<text y="125">4</text>
+<text y="151">5</text>
+<text y="177">6</text>
+<text y="203">7</text>
+<text y="229">8</text>
+<text y="255">9</text>
+        </g>
+      </svg>
 <svg x="144" y="-21" width="16" height="26" overflow="hidden">
         <g class="wheel" style="animation-duration:10s;animation-delay:-0s">
-          <text y="21">6</text>
-<text y="47">7</text>
-<text y="73">8</text>
-<text y="99">9</text>
-<text y="125">0</text>
-<text y="151">1</text>
-<text y="177">2</text>
-<text y="203">3</text>
-<text y="229">4</text>
-<text y="255">5</text>
+          <text y="21">3</text>
+<text y="47">4</text>
+<text y="73">5</text>
+<text y="99">6</text>
+<text y="125">7</text>
+<text y="151">8</text>
+<text y="177">9</text>
+<text y="203">0</text>
+<text y="229">1</text>
+<text y="255">2</text>
         </g>
       </svg>
   </g>
