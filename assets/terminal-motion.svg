@@ -388,7 +388,7 @@
   </g>
 <g transform="translate(875 0)">
     <path transform="translate(-68 23) scale(1.22)" d="M3 3h9l10 10-9 9L3 12zM9 7.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0" stroke="#ff343e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="17" y="54" font-size="41" font-weight="bold">182</text>
+    <text x="17" y="54" font-size="41" font-weight="bold">183</text>
     <text y="84" font-size="18" letter-spacing="2" fill="#ff343e">RELEASES</text>
   </g>
   </g>

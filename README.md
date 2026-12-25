@@ -3,7 +3,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/terminal-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/terminal-motion.svg">
-  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 13 repos, 49 stars, 10 forks, 182 releases.">
+  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 13 repos, 49 stars, 10 forks, 183 releases.">
 </picture>
 <!-- /terminal -->
 
@@ -64,25 +64,25 @@
 </picture></h3>
 
 <p>
-  <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus/releases/tag/v2026.12.23.21"><picture>
+  <a href="https://github.com/alexphillips-dev/Crimson-Core/releases/tag/v2026.12.25.05"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-1-mobile.svg">
-  <img width="100%" src="./assets/release-1.svg" alt="Parity Check Tuning Plus · v2026.12.23.21 · Dec 24, 2026 — Release notes">
+  <img width="100%" src="./assets/release-1.svg" alt="Crimson Core · v2026.12.25.05 · Dec 25, 2026 — Release notes">
+</picture></a><br>
+  <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus/releases/tag/v2026.12.23.21"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/release-2-mobile.svg">
+  <img width="100%" src="./assets/release-2.svg" alt="Parity Check Tuning Plus · v2026.12.23.21 · Dec 24, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/GearBeacon/releases/tag/v1.4.5"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-2-mobile.svg">
-  <img width="100%" src="./assets/release-2.svg" alt="GearBeacon · v1.4.5 · Dec 21, 2026 — Release notes">
+  <source media="(max-width: 700px)" srcset="./assets/release-3-mobile.svg">
+  <img width="100%" src="./assets/release-3.svg" alt="GearBeacon · v1.4.5 · Dec 21, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/Teams-Always-Green/releases/tag/v2.1.0"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-3-mobile.svg">
-  <img width="100%" src="./assets/release-3.svg" alt="Teams Always Green · v2.1.0 · Dec 21, 2026 — Release notes">
+  <source media="(max-width: 700px)" srcset="./assets/release-4-mobile.svg">
+  <img width="100%" src="./assets/release-4.svg" alt="Teams Always Green · v2.1.0 · Dec 21, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/ImpactGuard/releases/tag/v2026.12.18.02"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-4-mobile.svg">
-  <img width="100%" src="./assets/release-4.svg" alt="ImpactGuard · v2026.12.18.02 · Dec 18, 2026 — Release notes">
-</picture></a><br>
-  <a href="https://github.com/alexphillips-dev/FolderView-Plus/releases/tag/v2026.12.18.10"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-5-mobile.svg">
-  <img width="100%" src="./assets/release-5.svg" alt="FolderView Plus · v2026.12.18.10 · Dec 18, 2026 — Release notes">
+  <img width="100%" src="./assets/release-5.svg" alt="ImpactGuard · v2026.12.18.02 · Dec 18, 2026 — Release notes">
 </picture></a>
 </p>
 <!-- /releases -->
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="529 public commit contributions and 76 stable releases from 2026-06-28 to 2026-12-25. 1,062 all-time stable asset downloads. Language shares by bytes — JavaScript 65.9%, PHP 13.0%, Go 5.9%, CSS 4.9%, Other 10.4%.">
+  <img width="100%" src="./assets/analytics.svg" alt="580 public commit contributions and 77 stable releases from 2026-06-28 to 2026-12-25. 1,070 all-time stable asset downloads. Language shares by bytes — JavaScript 64.7%, PHP 13.0%, Go 5.7%, CSS 5.4%, Other 11.2%.">
 </picture>
 
 <picture>
@@ -126,7 +126,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/homelab-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/homelab-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/homelab-motion.svg">
-  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Crimson Core on Dec 24, 2026, Parity Check Tuning Plus on Dec 24, 2026, GearBeacon on Dec 21, 2026.">
+  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Crimson Core on Dec 25, 2026, Parity Check Tuning Plus on Dec 24, 2026, GearBeacon on Dec 21, 2026.">
 </picture>
 <!-- /homelab -->
 
