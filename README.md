@@ -3,7 +3,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/terminal-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/terminal-motion.svg">
-  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 49 stars, 10 forks, 182 releases.">
+  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 13 repos, 49 stars, 10 forks, 182 releases.">
 </picture>
 <!-- /terminal -->
 
@@ -14,7 +14,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 358. At midnight the exchange connected every empty place at every dinner table in the county. For the first time since the flood the living were able to hear how hungry the dead had become. Sealed note. VALE HAS FOUND RELIEF.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 359. The parcel bore no address. Inside, beneath a layer of wet tissue, was a small recording of the sound the recipient's parents made on first discovering the crib was empty. Sealed note. THE STAIRS LEAD TO A DESK.">
 </picture>
 <!-- /about -->
 
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="528 public commit contributions and 76 stable releases from 2026-06-28 to 2026-12-24. 1,062 all-time stable asset downloads. Language shares by bytes — JavaScript 65.9%, PHP 13.0%, Go 5.9%, CSS 4.9%, Other 10.4%.">
+  <img width="100%" src="./assets/analytics.svg" alt="529 public commit contributions and 76 stable releases from 2026-06-28 to 2026-12-25. 1,062 all-time stable asset downloads. Language shares by bytes — JavaScript 65.9%, PHP 13.0%, Go 5.9%, CSS 4.9%, Other 10.4%.">
 </picture>
 
 <picture>
@@ -126,7 +126,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/homelab-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/homelab-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/homelab-motion.svg">
-  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Parity Check Tuning Plus on Dec 24, 2026, GearBeacon on Dec 21, 2026, Teams Always Green on Dec 21, 2026.">
+  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Crimson Core on Dec 24, 2026, Parity Check Tuning Plus on Dec 24, 2026, GearBeacon on Dec 21, 2026.">
 </picture>
 <!-- /homelab -->
 

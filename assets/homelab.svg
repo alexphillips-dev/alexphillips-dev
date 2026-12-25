@@ -162,18 +162,18 @@
     <path d="M0 31H448" stroke="#6b111c"/>
     <g transform="translate(0 78)">
       <text fill="#ff343e" font-size="21">01</text>
-      <text x="52" font-size="24" font-weight="bold">Parity Check Tuning Plus</text>
-      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 24, 2026  ·  cac7322</text>
+      <text x="52" font-size="24" font-weight="bold">Crimson Core</text>
+      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 24, 2026  ·  1e2dfd2</text>
     </g>
 <g transform="translate(0 167)">
       <text fill="#ff343e" font-size="21">02</text>
-      <text x="52" font-size="24" font-weight="bold">GearBeacon</text>
-      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 21, 2026  ·  636c3a2</text>
+      <text x="52" font-size="24" font-weight="bold">Parity Check Tuning Plus</text>
+      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 24, 2026  ·  cac7322</text>
     </g>
 <g transform="translate(0 256)">
       <text fill="#ff343e" font-size="21">03</text>
-      <text x="52" font-size="24" font-weight="bold">Teams Always Green</text>
-      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 21, 2026  ·  53ee22a</text>
+      <text x="52" font-size="24" font-weight="bold">GearBeacon</text>
+      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 21, 2026  ·  636c3a2</text>
     </g>
   </g>
   <rect width="100%" height="100%" fill="url(#scan)" opacity="0.6"/>
