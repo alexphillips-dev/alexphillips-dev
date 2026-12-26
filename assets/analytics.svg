@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#f6e5df">
-  <title>580 public commit contributions and 77 stable releases from 2026-06-28 to 2026-12-26. 1,071 all-time stable asset downloads. Language shares by bytes — JavaScript 64.7%, PHP 13.0%, Go 5.7%, CSS 5.4%, Other 11.2%.</title>
+  <title>595 public commit contributions and 79 stable releases from 2026-06-28 to 2026-12-26. 1,086 all-time stable asset downloads. Language shares by bytes — JavaScript 63.2%, PHP 13.0%, Python 6.0%, Go 5.6%, Other 12.2%.</title>
   <defs><linearGradient id="edge"><stop stop-color="#5e0310"/><stop offset=".4" stop-color="#200207"/><stop offset="1" stop-color="#95091b"/></linearGradient>
     <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#000" stroke-opacity=".48"/></pattern></defs>
   <rect width="100%" height="100%" rx="5" fill="#050304"/>
@@ -7,10 +7,10 @@
     <linearGradient id="volume" x2="0" y2="1"><stop stop-color="#ff343e"/><stop offset="1" stop-color="#630815"/></linearGradient>
   </defs>
   <g transform="translate(32 48)" font-size="21">
-    <text font-weight="bold" fill="#ff343e">77 RELEASES</text>
+    <text font-weight="bold" fill="#ff343e">79 RELEASES</text>
     <text x="443" text-anchor="end" fill="#cfaeaa">26 weeks</text>
     <path d="M0 78H438M0 117H438M0 155H438" stroke="#491019" stroke-dasharray="4 5"/>
-    <text y="44" fill="#cfaeaa">1,071 asset downloads · all time</text>
+    <text y="44" fill="#cfaeaa">1,086 asset downloads · all time</text>
     <rect x="0" y="181" width="12" height="13" rx="2" fill="url(#volume)"><title>Week of 2026-06-28 • 1 releases</title></rect>
 <rect x="17" y="79" width="12" height="115" rx="2" fill="url(#volume)"><title>Week of 2026-07-05 • 9 releases</title></rect>
 <rect x="34" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-07-12 • 2 releases</title></rect>
@@ -36,7 +36,7 @@
 <rect x="374" y="168" width="12" height="26" rx="2" fill="url(#volume)"><title>Week of 2026-11-29 • 2 releases</title></rect>
 <rect x="391" y="156" width="12" height="38" rx="2" fill="url(#volume)"><title>Week of 2026-12-06 • 3 releases</title></rect>
 <rect x="408" y="92" width="12" height="102" rx="2" fill="url(#volume)"><title>Week of 2026-12-13 • 8 releases</title></rect>
-<rect x="425" y="105" width="12" height="89" rx="2" fill="url(#volume)"><title>Week of 2026-12-20 • 7 releases</title></rect>
+<rect x="425" y="79" width="12" height="115" rx="2" fill="url(#volume)"><title>Week of 2026-12-20 • 9 releases</title></rect>
     <text y="226" fill="#cfaeaa">Jun 28, 2026</text>
     <text x="443" y="226" fill="#cfaeaa" text-anchor="end">Dec 26, 2026</text>
   </g>
@@ -46,8 +46,8 @@
     <g transform="translate(0 68)">
       <text>JavaScript</text>
       <rect x="155" y="-14" width="197" height="13" rx="1" fill="#36090e"/>
-      <rect x="155" y="-14" width="127.5" height="13" rx="1" fill="#ff343e"/>
-      <text x="443" text-anchor="end">64.7%</text>
+      <rect x="155" y="-14" width="124.6" height="13" rx="1" fill="#ff343e"/>
+      <text x="443" text-anchor="end">63.2%</text>
     </g>
 <g transform="translate(0 106)">
       <text>PHP</text>
@@ -56,22 +56,22 @@
       <text x="443" text-anchor="end">13.0%</text>
     </g>
 <g transform="translate(0 144)">
-      <text>Go</text>
+      <text>Python</text>
       <rect x="155" y="-14" width="197" height="13" rx="1" fill="#36090e"/>
-      <rect x="155" y="-14" width="11.3" height="13" rx="1" fill="#ee777a"/>
-      <text x="443" text-anchor="end">5.7%</text>
+      <rect x="155" y="-14" width="11.7" height="13" rx="1" fill="#ee777a"/>
+      <text x="443" text-anchor="end">6.0%</text>
     </g>
 <g transform="translate(0 182)">
-      <text>CSS</text>
+      <text>Go</text>
       <rect x="155" y="-14" width="197" height="13" rx="1" fill="#36090e"/>
-      <rect x="155" y="-14" width="10.5" height="13" rx="1" fill="#ee777a"/>
-      <text x="443" text-anchor="end">5.4%</text>
+      <rect x="155" y="-14" width="11.0" height="13" rx="1" fill="#ee777a"/>
+      <text x="443" text-anchor="end">5.6%</text>
     </g>
 <g transform="translate(0 220)">
       <text>Other</text>
       <rect x="155" y="-14" width="197" height="13" rx="1" fill="#36090e"/>
-      <rect x="155" y="-14" width="22.1" height="13" rx="1" fill="#ee777a"/>
-      <text x="443" text-anchor="end">11.2%</text>
+      <rect x="155" y="-14" width="24.1" height="13" rx="1" fill="#ee777a"/>
+      <text x="443" text-anchor="end">12.2%</text>
     </g>
   </g>
   <rect width="100%" height="100%" fill="url(#scan)" opacity="0.6"/>
