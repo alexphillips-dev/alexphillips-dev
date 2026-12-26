@@ -14,7 +14,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 359. The parcel bore no address. Inside, beneath a layer of wet tissue, was a small recording of the sound the recipient's parents made on first discovering the crib was empty. Sealed note. THE STAIRS LEAD TO A DESK.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 360. A technician found the source of the expanding archive in the brief movement of the eye at the end of a line of text. In the time it takes to find the next line, there is room for an entire life. Sealed note. THE READER IS SOCKET 318.">
 </picture>
 <!-- /about -->
 
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="580 public commit contributions and 77 stable releases from 2026-06-28 to 2026-12-25. 1,071 all-time stable asset downloads. Language shares by bytes — JavaScript 64.7%, PHP 13.0%, Go 5.7%, CSS 5.4%, Other 11.2%.">
+  <img width="100%" src="./assets/analytics.svg" alt="580 public commit contributions and 77 stable releases from 2026-06-28 to 2026-12-26. 1,071 all-time stable asset downloads. Language shares by bytes — JavaScript 64.7%, PHP 13.0%, Go 5.7%, CSS 5.4%, Other 11.2%.">
 </picture>
 
 <picture>
