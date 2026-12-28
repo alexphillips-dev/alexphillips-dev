@@ -3,7 +3,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/terminal-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/terminal-motion.svg">
-  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 49 stars, 11 forks, 185 releases.">
+  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 50 stars, 11 forks, 185 releases.">
 </picture>
 <!-- /terminal -->
 
@@ -35,7 +35,7 @@
 </picture></a>
   <a href="https://github.com/alexphillips-dev/Appdata-Cleanup-Plus"><picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/Appdata-Cleanup-Plus-motion.svg">
-  <img src="./assets/Appdata-Cleanup-Plus.svg" alt="Appdata Cleanup Plus — Find leftover Docker appdata and move it to quarantine before deleting it. JavaScript, v2026.12.10.02. 4 stars, 3 forks. Build status — Passing. Updated 2026-12-10.">
+  <img src="./assets/Appdata-Cleanup-Plus.svg" alt="Appdata Cleanup Plus — Find leftover Docker appdata and move it to quarantine before deleting it. JavaScript, v2026.12.10.02. 5 stars, 3 forks. Build status — Passing. Updated 2026-12-10.">
 </picture></a>
   <a href="https://github.com/alexphillips-dev/ImpactGuard"><picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/ImpactGuard-motion.svg">

@@ -334,7 +334,7 @@
   </g>
 <g transform="translate(225 0)">
     <path transform="translate(-12 13) scale(1)" d="M12 2l3.1 6.4 7 1-5 4.9 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5-4.9 7-1z" stroke="#ff343e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="0" y="81" font-size="41" font-weight="bold">49</text>
+    <text x="0" y="81" font-size="41" font-weight="bold">50</text>
     <text y="108" font-size="19" letter-spacing="2" fill="#ff343e">STARS</text>
   </g>
 <g transform="translate(375 0)">
