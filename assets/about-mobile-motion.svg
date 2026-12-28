@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="585" viewBox="0 0 540 585" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#f6e5df">
-  <title>Archive K-17. Fragment 361. The final census recorded 317 people below the water and one person distributed across the surface of the earth. The enumerator had considerable difficulty deciding which of the two groups was alone. Sealed note. VALE HAS FOUND RELIEF.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="551" viewBox="0 0 540 551" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#f6e5df">
+  <title>Archive K-17. Fragment 362. The signal from socket 318 has been isolated. It consists of the private sound a person hears while reading silently. Every sample so far has been in the listener's own voice. Sealed note. THE STAIRS LEAD TO A DESK.</title>
   <style>
     @media all {
       .dial {animation:spin 87s infinite linear reverse}
@@ -31,11 +31,11 @@
     <linearGradient id="edge"><stop stop-color="#5e0310"/><stop offset=".4" stop-color="#200207"/><stop offset="1" stop-color="#95091b"/></linearGradient>
     <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#000" stroke-opacity=".48"/></pattern>
     <pattern id="stripe" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-1 1L1-1M0 9L9 0M8 10L10 8" stroke="#680913" stroke-width="3"/></pattern>
-    <clipPath id="slice"><path d="M0 89h540v6H0zM0 413h540v4H0zM0 144h540v2H0z"/></clipPath>
+    <clipPath id="slice"><path d="M0 89h540v6H0zM0 379h540v4H0zM0 144h540v2H0z"/></clipPath>
   </defs>
   <rect width="100%" height="100%" rx="7" fill="#050304"/>
-  <rect x="2" y="2" width="536" height="581" rx="7" fill="none" stroke="url(#edge)" stroke-width="3"/>
-  <path d="M2 30V2H30M510 2h28v28M2 555v28h28M510 583h28v-28" stroke="#f11b2c" stroke-width="3" fill="none"/>
+  <rect x="2" y="2" width="536" height="547" rx="7" fill="none" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M2 30V2H30M510 2h28v28M2 521v28h28M510 549h28v-28" stroke="#f11b2c" stroke-width="3" fill="none"/>
   <g id="signal" class="tear">
     <g transform="translate(429 97) scale(0.55)" fill="none" stroke="#c20f23">
     <circle r="185" fill="url(#aura)" stroke="none"/>
@@ -125,87 +125,79 @@
     <g transform="translate(26 49)">
       <path d="M0-15h7V0H0zM11-15h4V0h-4zM20-15h3V0h-3z" fill="#d90920"/>
       <text x="37" font-size="19" letter-spacing="2.4" fill="#ff343e">K-17   /   ARCHIVE</text>
-      <text y="49" font-size="36" font-weight="bold" letter-spacing="1">FRAGMENT <tspan fill="#ff2338">361</tspan></text>
-      <text y="87" fill="#82202a" font-size="17" letter-spacing="1.5">03:17:11Z  //  12-27  //  Ø</text>
+      <text y="49" font-size="36" font-weight="bold" letter-spacing="1">FRAGMENT <tspan fill="#ff2338">362</tspan></text>
+      <text y="87" fill="#82202a" font-size="17" letter-spacing="1.5">03:17:11Z  //  12-28  //  Ø</text>
     </g>
     <path d="M26 171h488" stroke="#6b111c"/>
     <g transform="translate(26 221)" font-size="23" style="--delay:80ms">
-    <text class="plain">The final census recorded 317</text>
+    <text class="plain">The signal from socket 318 has</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">9|0 Z77|/ /0=Z|K 7?=1X??7 %:K</text>
-      <text class="second">+:Z K/Z%9 =?#VXK #9Z7K11/ %|Z</text>
-      <text class="third">X=? ?|K7V +=Z1Z/ :/1##70: #||</text>
+      <text class="first">9?: =%0:=7 :=X0 :+1||: V:# 9%#</text>
+      <text class="second">%%9 |XZ#00 XK:X +ZKV:V X#| |9K</text>
+      <text class="third">9Z? ?Z:K/7 7K09 ?V#1%X 9+: |17</text>
     </g>
   </g>
-  <g transform="translate(26 255)" font-size="23" style="--delay:211ms">
-    <text class="plain">people below the water and one</text>
+  <g transform="translate(26 255)" font-size="23" style="--delay:233ms">
+    <text class="plain">been isolated. It consists of the</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">0K=Z|V 7|9=? ?90 9|?X9 Z%? ?%1</text>
-      <text class="second">?#/K#: ?XV/7 %97 ZV|0# #0% XZ7</text>
-      <text class="third">Z=|X+= =0V=X X+X 9?=K/ ?07 1|0</text>
+      <text class="first">||0| :79:1ZV99 /X :0:1?X|0 =+ KKK</text>
+      <text class="second">VK+? ?07:0%#K% 10 0X+/V%VX =0 X+:</text>
+      <text class="third">:XXX =?+V|?/09 1: =?:X11=Z 01 V=+</text>
     </g>
   </g>
-  <g transform="translate(26 289)" font-size="23" style="--delay:343ms">
-    <text class="plain">person distributed across the</text>
+  <g transform="translate(26 289)" font-size="23" style="--delay:387ms">
+    <text class="plain">private sound a person hears while</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">717=%0 :#77V?#K:70 ?:|V?1 X+V</text>
-      <text class="second">|=?|9X ?X0X0%XX|/K ?#91+1 +#0</text>
-      <text class="third">/01??9 #==XZ1+::ZV :10=X0 X9=</text>
+      <text class="first">%#0K19: 9/K|% : 0=:?K0 #%1:K 9Z/?0</text>
+      <text class="second">+|/=#%: V=:1= | +K9+:9 :VK/% /|%%#</text>
+      <text class="third">7/ZK07| :1+#= 9 K#%ZX? 9#K/X ++7#:</text>
     </g>
   </g>
-  <g transform="translate(26 323)" font-size="23" style="--delay:474ms">
-    <text class="plain">surface of the earth. The</text>
+  <g transform="translate(26 323)" font-size="23" style="--delay:540ms">
+    <text class="plain">reading silently. Every sample so</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">K#VV|Z+ /| %=? ?|1?X/ %K/</text>
-      <text class="second">|/9=XXV =+ ZV7 V?:9== VZ9</text>
-      <text class="third">K%?:/#1 VX #== |17XZX V/|</text>
+      <text class="first">?/1=7%: 0#=?V#=+7 7=?=K VK979: 10</text>
+      <text class="second">7K7?09K 1?09|=1|K XVZV# 9VZ|1V X/</text>
+      <text class="third">/0|=X10 9#/?79=Z9 9||/V %?0+:1 V7</text>
     </g>
   </g>
-  <g transform="translate(26 357)" font-size="23" style="--delay:606ms">
-    <text class="plain">enumerator had considerable</text>
+  <g transform="translate(26 357)" font-size="23" style="--delay:693ms">
+    <text class="plain">far has been in the listener's own</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">K+0:=:Z+X? Z=V 0V#|VZ|#Z||=</text>
-      <text class="second">:K=/V7:/?| 97= 7V%+:1%|%1X?</text>
-      <text class="third">|K++?|/?X# 7?1 V17:?/|+#X==</text>
+      <text class="first">//1 0|7 %7%= Z= #== %X=XX||%#7 /?9</text>
+      <text class="second">K1+ 71Z +:?? =| ?|7 %K1V#?9Z=1 K%+</text>
+      <text class="third">#K= /|9 91%: 1? :%% 1|/#V7=ZX? ?Z?</text>
     </g>
   </g>
-  <g transform="translate(26 391)" font-size="23" style="--delay:737ms">
-    <text class="plain">difficulty deciding which of the</text>
+  <g transform="translate(26 391)" font-size="23" style="--delay:847ms">
+    <text class="plain">voice.</text>
     <g display="none" class="cipher" fill="#e73340">
-      <text class="first">?#++://1:Z K7#?V7+# 1V+?1 =1 |91</text>
-      <text class="second">=7%#?V00#1 9K:=%0?| V7K/? :1 9V9</text>
-      <text class="third">/+K90%%%X+ 1:|ZK0V/ 19|K| %% /1X</text>
-    </g>
-  </g>
-  <g transform="translate(26 425)" font-size="23" style="--delay:869ms">
-    <text class="plain">two groups was alone.</text>
-    <g display="none" class="cipher" fill="#e73340">
-      <text class="first">|+1 01?=%Z #?0 |709ZX</text>
-      <text class="second">?:# 1X:+X9 ZX% ?+X/91</text>
-      <text class="third">1/Z KK+?|9 :%7 Z/#9K#</text>
+      <text class="first">+7+7X0</text>
+      <text class="second">7VV/9?</text>
+      <text class="third">0/KX=#</text>
     </g>
   </g>
     <!-- carrier idle -->
   </g>
   <g class="echo" opacity="0" clip-path="url(#slice)"><use href="#signal" x="-16"/></g>
-  <path d="M26 461h488" stroke="#5e0d1a"/>
-  <g transform="translate(26 496)">
+  <path d="M26 427h488" stroke="#5e0d1a"/>
+  <g transform="translate(26 462)">
     <text font-size="19" fill="#c5404b">[318]</text>
-    <text font-size="20" x="80" fill="#ff7579">VALE HAS FOUND RELIEF</text>
+    <text font-size="20" x="80" fill="#ff7579">THE STAIRS LEAD TO A DESK</text>
     <g class="shutter" display="none">
-      <rect x="76" y="-18" width="270.5" height="22" fill="#260005"/>
-      <rect x="76" y="-18" width="270.5" height="22" fill="url(#stripe)"/>
+      <rect x="76" y="-18" width="320.5" height="22" fill="#260005"/>
+      <rect x="76" y="-18" width="320.5" height="22" fill="url(#stripe)"/>
     </g>
   </g>
-  <text x="26" y="552" font-size="16" fill="#a12a36" letter-spacing="1.1">INTEGRITY / UNKNOWN</text>
-  <g transform="translate(354 552)" fill="#fd3645" font-size="23">
+  <text x="26" y="518" font-size="16" fill="#a12a36" letter-spacing="1.1">INTEGRITY / UNKNOWN</text>
+  <g transform="translate(354 518)" fill="#fd3645" font-size="23">
     <path fill="#a41120" d="M-25-8h7v7h-7z"/>
     <text x="0">8</text>
 <text x="16">2</text>
 <text x="32">9</text>
 <text x="48">4</text>
 <svg x="64" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:1000000s;animation-delay:-94754s">
+        <g class="wheel" style="animation-duration:1000000s;animation-delay:-95071s">
           <text y="21">2</text>
 <text y="47">3</text>
 <text y="73">4</text>
@@ -219,7 +211,7 @@
         </g>
       </svg>
 <svg x="80" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:100000s;animation-delay:-4754s">
+        <g class="wheel" style="animation-duration:100000s;animation-delay:-5071s">
           <text y="21">9</text>
 <text y="47">0</text>
 <text y="73">1</text>
@@ -233,35 +225,7 @@
         </g>
       </svg>
 <svg x="96" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:10000s;animation-delay:-754s">
-          <text y="21">4</text>
-<text y="47">5</text>
-<text y="73">6</text>
-<text y="99">7</text>
-<text y="125">8</text>
-<text y="151">9</text>
-<text y="177">0</text>
-<text y="203">1</text>
-<text y="229">2</text>
-<text y="255">3</text>
-        </g>
-      </svg>
-<svg x="112" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:1000s;animation-delay:-54s">
-          <text y="21">7</text>
-<text y="47">8</text>
-<text y="73">9</text>
-<text y="99">0</text>
-<text y="125">1</text>
-<text y="151">2</text>
-<text y="177">3</text>
-<text y="203">4</text>
-<text y="229">5</text>
-<text y="255">6</text>
-        </g>
-      </svg>
-<svg x="128" y="-21" width="16" height="26" overflow="hidden">
-        <g class="wheel" style="animation-duration:100s;animation-delay:-4s">
+        <g class="wheel" style="animation-duration:10000s;animation-delay:-71s">
           <text y="21">5</text>
 <text y="47">6</text>
 <text y="73">7</text>
@@ -274,18 +238,46 @@
 <text y="255">4</text>
         </g>
       </svg>
+<svg x="112" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:1000s;animation-delay:-71s">
+          <text y="21">0</text>
+<text y="47">1</text>
+<text y="73">2</text>
+<text y="99">3</text>
+<text y="125">4</text>
+<text y="151">5</text>
+<text y="177">6</text>
+<text y="203">7</text>
+<text y="229">8</text>
+<text y="255">9</text>
+        </g>
+      </svg>
+<svg x="128" y="-21" width="16" height="26" overflow="hidden">
+        <g class="wheel" style="animation-duration:100s;animation-delay:-1s">
+          <text y="21">7</text>
+<text y="47">8</text>
+<text y="73">9</text>
+<text y="99">0</text>
+<text y="125">1</text>
+<text y="151">2</text>
+<text y="177">3</text>
+<text y="203">4</text>
+<text y="229">5</text>
+<text y="255">6</text>
+        </g>
+      </svg>
 <svg x="144" y="-21" width="16" height="26" overflow="hidden">
         <g class="wheel" style="animation-duration:10s;animation-delay:-0s">
-          <text y="21">4</text>
-<text y="47">5</text>
-<text y="73">6</text>
-<text y="99">7</text>
-<text y="125">8</text>
-<text y="151">9</text>
-<text y="177">0</text>
-<text y="203">1</text>
-<text y="229">2</text>
-<text y="255">3</text>
+          <text y="21">1</text>
+<text y="47">2</text>
+<text y="73">3</text>
+<text y="99">4</text>
+<text y="125">5</text>
+<text y="151">6</text>
+<text y="177">7</text>
+<text y="203">8</text>
+<text y="229">9</text>
+<text y="255">0</text>
         </g>
       </svg>
   </g>

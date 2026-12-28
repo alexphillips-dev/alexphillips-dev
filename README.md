@@ -14,7 +14,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 361. The final census recorded 317 people below the water and one person distributed across the surface of the earth. The enumerator had considerable difficulty deciding which of the two groups was alone. Sealed note. VALE HAS FOUND RELIEF.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 362. The signal from socket 318 has been isolated. It consists of the private sound a person hears while reading silently. Every sample so far has been in the listener's own voice. Sealed note. THE STAIRS LEAD TO A DESK.">
 </picture>
 <!-- /about -->
 
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="589 public commit contributions and 77 stable releases from 2026-07-05 to 2026-12-27. 1,080 all-time stable asset downloads. Language shares by bytes — JavaScript 64.0%, PHP 13.2%, Go 5.7%, CSS 5.6%, Other 11.6%.">
+  <img width="100%" src="./assets/analytics.svg" alt="589 public commit contributions and 77 stable releases from 2026-07-05 to 2026-12-28. 1,080 all-time stable asset downloads. Language shares by bytes — JavaScript 64.0%, PHP 13.2%, Go 5.7%, CSS 5.6%, Other 11.6%.">
 </picture>
 
 <picture>
