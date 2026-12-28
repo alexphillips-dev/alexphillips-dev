@@ -3,7 +3,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/terminal-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/terminal-motion.svg">
-  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 49 stars, 11 forks, 184 releases.">
+  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 49 stars, 11 forks, 185 releases.">
 </picture>
 <!-- /terminal -->
 
@@ -64,9 +64,9 @@
 </picture></h3>
 
 <p>
-  <a href="https://github.com/alexphillips-dev/Crimson-Core/releases/tag/v2026.12.26.01"><picture>
+  <a href="https://github.com/alexphillips-dev/Crimson-Core/releases/tag/v2026.12.27.09"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-1-mobile.svg">
-  <img width="100%" src="./assets/release-1.svg" alt="Crimson Core · v2026.12.26.01 · Dec 26, 2026 — Release notes">
+  <img width="100%" src="./assets/release-1.svg" alt="Crimson Core · v2026.12.27.09 · Dec 28, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus/releases/tag/v2026.12.23.21"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-2-mobile.svg">
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="589 public commit contributions and 77 stable releases from 2026-07-05 to 2026-12-28. 1,080 all-time stable asset downloads. Language shares by bytes — JavaScript 64.0%, PHP 13.2%, Go 5.7%, CSS 5.6%, Other 11.6%.">
+  <img width="100%" src="./assets/analytics.svg" alt="613 public commit contributions and 78 stable releases from 2026-07-05 to 2026-12-28. 1,090 all-time stable asset downloads. Language shares by bytes — JavaScript 63.0%, PHP 13.1%, Python 6.3%, CSS 5.7%, Other 11.9%.">
 </picture>
 
 <picture>
@@ -126,7 +126,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/homelab-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/homelab-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/homelab-motion.svg">
-  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — unraid ca templates on Dec 26, 2026, Crimson Core on Dec 26, 2026, Parity Check Tuning Plus on Dec 24, 2026.">
+  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Crimson Core on Dec 28, 2026, unraid ca templates on Dec 26, 2026, Parity Check Tuning Plus on Dec 24, 2026.">
 </picture>
 <!-- /homelab -->
 

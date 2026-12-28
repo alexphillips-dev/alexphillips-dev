@@ -162,13 +162,13 @@
     <path d="M0 31H448" stroke="#6b111c"/>
     <g transform="translate(0 78)">
       <text fill="#ff343e" font-size="21">01</text>
-      <text x="52" font-size="24" font-weight="bold">unraid ca templates</text>
-      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 26, 2026  ·  0957dff</text>
+      <text x="52" font-size="24" font-weight="bold">Crimson Core</text>
+      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 28, 2026  ·  f8043fa</text>
     </g>
 <g transform="translate(0 167)">
       <text fill="#ff343e" font-size="21">02</text>
-      <text x="52" font-size="24" font-weight="bold">Crimson Core</text>
-      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 26, 2026  ·  aa7f516</text>
+      <text x="52" font-size="24" font-weight="bold">unraid ca templates</text>
+      <text x="52" y="32" font-size="20" fill="#d5b5ae">Dec 26, 2026  ·  0957dff</text>
     </g>
 <g transform="translate(0 256)">
       <text fill="#ff343e" font-size="21">03</text>
