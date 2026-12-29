@@ -3,7 +3,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/terminal-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/terminal-motion.svg">
-  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 50 stars, 11 forks, 185 releases.">
+  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 50 stars, 11 forks, 186 releases.">
 </picture>
 <!-- /terminal -->
 
@@ -14,7 +14,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 362. The signal from socket 318 has been isolated. It consists of the private sound a person hears while reading silently. Every sample so far has been in the listener's own voice. Sealed note. THE STAIRS LEAD TO A DESK.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 363. The commission's last unopened envelope contained a receipt for one dry room, one working telephone and a year's supply of strangers willing to finish a sentence. Sealed note. THE READER IS SOCKET 318.">
 </picture>
 <!-- /about -->
 
@@ -35,7 +35,7 @@
 </picture></a>
   <a href="https://github.com/alexphillips-dev/Appdata-Cleanup-Plus"><picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/Appdata-Cleanup-Plus-motion.svg">
-  <img src="./assets/Appdata-Cleanup-Plus.svg" alt="Appdata Cleanup Plus — Find leftover Docker appdata and move it to quarantine before deleting it. JavaScript, v2026.12.10.02. 5 stars, 3 forks. Build status — Passing. Updated 2026-12-10.">
+  <img src="./assets/Appdata-Cleanup-Plus.svg" alt="Appdata Cleanup Plus — Find leftover Docker appdata and move it to quarantine before deleting it. JavaScript, v2026.12.28.02. 5 stars, 3 forks. Build status — Passing. Updated 2026-12-28.">
 </picture></a>
   <a href="https://github.com/alexphillips-dev/ImpactGuard"><picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/ImpactGuard-motion.svg">
@@ -64,25 +64,25 @@
 </picture></h3>
 
 <p>
-  <a href="https://github.com/alexphillips-dev/Crimson-Core/releases/tag/v2026.12.27.09"><picture>
+  <a href="https://github.com/alexphillips-dev/Appdata-Cleanup-Plus/releases/tag/v2026.12.28.02"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-1-mobile.svg">
-  <img width="100%" src="./assets/release-1.svg" alt="Crimson Core · v2026.12.27.09 · Dec 28, 2026 — Release notes">
+  <img width="100%" src="./assets/release-1.svg" alt="Appdata Cleanup Plus · v2026.12.28.02 · Dec 28, 2026 — Release notes">
+</picture></a><br>
+  <a href="https://github.com/alexphillips-dev/Crimson-Core/releases/tag/v2026.12.27.09"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/release-2-mobile.svg">
+  <img width="100%" src="./assets/release-2.svg" alt="Crimson Core · v2026.12.27.09 · Dec 28, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus/releases/tag/v2026.12.23.21"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-2-mobile.svg">
-  <img width="100%" src="./assets/release-2.svg" alt="Parity Check Tuning Plus · v2026.12.23.21 · Dec 24, 2026 — Release notes">
+  <source media="(max-width: 700px)" srcset="./assets/release-3-mobile.svg">
+  <img width="100%" src="./assets/release-3.svg" alt="Parity Check Tuning Plus · v2026.12.23.21 · Dec 24, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/GearBeacon/releases/tag/v1.4.5"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-3-mobile.svg">
-  <img width="100%" src="./assets/release-3.svg" alt="GearBeacon · v1.4.5 · Dec 21, 2026 — Release notes">
+  <source media="(max-width: 700px)" srcset="./assets/release-4-mobile.svg">
+  <img width="100%" src="./assets/release-4.svg" alt="GearBeacon · v1.4.5 · Dec 21, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/Teams-Always-Green/releases/tag/v2.1.0"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-4-mobile.svg">
-  <img width="100%" src="./assets/release-4.svg" alt="Teams Always Green · v2.1.0 · Dec 21, 2026 — Release notes">
-</picture></a><br>
-  <a href="https://github.com/alexphillips-dev/ImpactGuard/releases/tag/v2026.12.18.02"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-5-mobile.svg">
-  <img width="100%" src="./assets/release-5.svg" alt="ImpactGuard · v2026.12.18.02 · Dec 18, 2026 — Release notes">
+  <img width="100%" src="./assets/release-5.svg" alt="Teams Always Green · v2.1.0 · Dec 21, 2026 — Release notes">
 </picture></a>
 </p>
 <!-- /releases -->
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="613 public commit contributions and 78 stable releases from 2026-07-05 to 2026-12-28. 1,090 all-time stable asset downloads. Language shares by bytes — JavaScript 63.0%, PHP 13.1%, Python 6.3%, CSS 5.7%, Other 11.9%.">
+  <img width="100%" src="./assets/analytics.svg" alt="619 public commit contributions and 79 stable releases from 2026-07-05 to 2026-12-29. 1,090 all-time stable asset downloads. Language shares by bytes — JavaScript 63.0%, PHP 13.1%, Python 6.3%, CSS 5.7%, Other 11.9%.">
 </picture>
 
 <picture>
@@ -126,7 +126,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/homelab-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/homelab-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/homelab-motion.svg">
-  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Crimson Core on Dec 28, 2026, unraid ca templates on Dec 26, 2026, Parity Check Tuning Plus on Dec 24, 2026.">
+  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Appdata Cleanup Plus on Dec 28, 2026, Crimson Core on Dec 28, 2026, unraid ca templates on Dec 26, 2026.">
 </picture>
 <!-- /homelab -->
 
