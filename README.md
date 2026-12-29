@@ -3,7 +3,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/terminal-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/terminal-motion.svg">
-  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 50 stars, 11 forks, 186 releases.">
+  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 50 stars, 11 forks, 188 releases.">
 </picture>
 <!-- /terminal -->
 
@@ -43,11 +43,11 @@
 </picture></a>
   <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus"><picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/Parity-Check-Tuning-Plus-motion.svg">
-  <img src="./assets/Parity-Check-Tuning-Plus.svg" alt="Parity Check Tuning Plus — Split parity checks into shorter runs and pause when disks get too hot. PHP, v2026.12.23.21. 3 stars, 0 forks. Build status — No CI. Updated 2026-12-24.">
+  <img src="./assets/Parity-Check-Tuning-Plus.svg" alt="Parity Check Tuning Plus — Split parity checks into shorter runs and pause when disks get too hot. PHP, v2026.12.29.02. 3 stars, 0 forks. Build status — No CI. Updated 2026-12-29.">
 </picture></a>
   <a href="https://github.com/alexphillips-dev/Data-Volume-Monitor"><picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/Data-Volume-Monitor-motion.svg">
-  <img src="./assets/Data-Volume-Monitor.svg" alt="Data Volume Monitor — Track network usage and pause selected containers when you reach a data cap. Python, 2026.11.23.03. 0 stars, 0 forks. Build status — Passing. Updated 2026-11-23.">
+  <img src="./assets/Data-Volume-Monitor.svg" alt="Data Volume Monitor — Track network usage and pause selected containers when you reach a data cap. Python, 2026.12.29.03. 0 stars, 0 forks. Build status — Passing. Updated 2026-12-29.">
 </picture></a>
 </p>
 
@@ -64,25 +64,25 @@
 </picture></h3>
 
 <p>
-  <a href="https://github.com/alexphillips-dev/Appdata-Cleanup-Plus/releases/tag/v2026.12.28.02"><picture>
+  <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus/releases/tag/v2026.12.29.02"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-1-mobile.svg">
-  <img width="100%" src="./assets/release-1.svg" alt="Appdata Cleanup Plus · v2026.12.28.02 · Dec 28, 2026 — Release notes">
+  <img width="100%" src="./assets/release-1.svg" alt="Parity Check Tuning Plus · v2026.12.29.02 · Dec 29, 2026 — Release notes">
+</picture></a><br>
+  <a href="https://github.com/alexphillips-dev/Data-Volume-Monitor/releases/tag/2026.12.29.03"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/release-2-mobile.svg">
+  <img width="100%" src="./assets/release-2.svg" alt="Data Volume Monitor · 2026.12.29.03 · Dec 29, 2026 — Release notes">
+</picture></a><br>
+  <a href="https://github.com/alexphillips-dev/Appdata-Cleanup-Plus/releases/tag/v2026.12.28.02"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/release-3-mobile.svg">
+  <img width="100%" src="./assets/release-3.svg" alt="Appdata Cleanup Plus · v2026.12.28.02 · Dec 28, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/Crimson-Core/releases/tag/v2026.12.27.09"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-2-mobile.svg">
-  <img width="100%" src="./assets/release-2.svg" alt="Crimson Core · v2026.12.27.09 · Dec 28, 2026 — Release notes">
-</picture></a><br>
-  <a href="https://github.com/alexphillips-dev/Parity-Check-Tuning-Plus/releases/tag/v2026.12.23.21"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-3-mobile.svg">
-  <img width="100%" src="./assets/release-3.svg" alt="Parity Check Tuning Plus · v2026.12.23.21 · Dec 24, 2026 — Release notes">
+  <source media="(max-width: 700px)" srcset="./assets/release-4-mobile.svg">
+  <img width="100%" src="./assets/release-4.svg" alt="Crimson Core · v2026.12.27.09 · Dec 28, 2026 — Release notes">
 </picture></a><br>
   <a href="https://github.com/alexphillips-dev/GearBeacon/releases/tag/v1.4.5"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/release-4-mobile.svg">
-  <img width="100%" src="./assets/release-4.svg" alt="GearBeacon · v1.4.5 · Dec 21, 2026 — Release notes">
-</picture></a><br>
-  <a href="https://github.com/alexphillips-dev/Teams-Always-Green/releases/tag/v2.1.0"><picture>
   <source media="(max-width: 700px)" srcset="./assets/release-5-mobile.svg">
-  <img width="100%" src="./assets/release-5.svg" alt="Teams Always Green · v2.1.0 · Dec 21, 2026 — Release notes">
+  <img width="100%" src="./assets/release-5.svg" alt="GearBeacon · v1.4.5 · Dec 21, 2026 — Release notes">
 </picture></a>
 </p>
 <!-- /releases -->
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="619 public commit contributions and 79 stable releases from 2026-07-05 to 2026-12-29. 1,090 all-time stable asset downloads. Language shares by bytes — JavaScript 63.0%, PHP 13.1%, Python 6.3%, CSS 5.7%, Other 11.9%.">
+  <img width="100%" src="./assets/analytics.svg" alt="633 public commit contributions and 81 stable releases from 2026-07-05 to 2026-12-29. 1,123 all-time stable asset downloads. Language shares by bytes — JavaScript 62.7%, PHP 13.3%, Python 6.4%, CSS 5.7%, Other 11.9%.">
 </picture>
 
 <picture>
@@ -126,7 +126,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/homelab-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/homelab-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/homelab-motion.svg">
-  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Appdata Cleanup Plus on Dec 28, 2026, Crimson Core on Dec 28, 2026, unraid ca templates on Dec 26, 2026.">
+  <img width="100%" src="./assets/homelab.svg" alt="Recent default-branch commits — Parity Check Tuning Plus on Dec 29, 2026, Data Volume Monitor on Dec 29, 2026, Appdata Cleanup Plus on Dec 28, 2026.">
 </picture>
 <!-- /homelab -->
 
