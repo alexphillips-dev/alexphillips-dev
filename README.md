@@ -14,7 +14,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 363. The commission's last unopened envelope contained a receipt for one dry room, one working telephone and a year's supply of strangers willing to finish a sentence. Sealed note. THE READER IS SOCKET 318.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 364. For the first time the reservoir is completely silent. At the edge of the water an old woman in a headset is carefully winding the town back onto a reel. Sealed note. VALE HAS FOUND RELIEF.">
 </picture>
 <!-- /about -->
 
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="633 public commit contributions and 82 stable releases from 2026-07-05 to 2026-12-29. 1,127 all-time stable asset downloads. Language shares by bytes — JavaScript 63.0%, PHP 13.3%, Python 6.4%, CSS 5.6%, Other 11.7%.">
+  <img width="100%" src="./assets/analytics.svg" alt="633 public commit contributions and 82 stable releases from 2026-07-05 to 2026-12-30. 1,127 all-time stable asset downloads. Language shares by bytes — JavaScript 63.0%, PHP 13.3%, Python 6.4%, CSS 5.6%, Other 11.7%.">
 </picture>
 
 <picture>
