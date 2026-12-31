@@ -14,7 +14,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 364. For the first time the reservoir is completely silent. At the edge of the water an old woman in a headset is carefully winding the town back onto a reel. Sealed note. VALE HAS FOUND RELIEF.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 365. The new operator takes the chair at midnight. There is no application and no interview. Somewhere a person reaches the bottom of a page and lingers for eleven seconds, trying to remember where the staircase came from. Intercept. HANDOVER. One vacant chair. One open line. The next voice to pronounce these words in silence will be accepted as a signature. Sealed note. THE STAIRS LEAD TO A DESK.">
 </picture>
 <!-- /about -->
 
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="658 public commit contributions and 83 stable releases from 2026-07-05 to 2026-12-30. 1,143 all-time stable asset downloads. Language shares by bytes — JavaScript 62.0%, PHP 13.4%, Python 7.2%, CSS 5.9%, Other 11.4%.">
+  <img width="100%" src="./assets/analytics.svg" alt="658 public commit contributions and 83 stable releases from 2026-07-05 to 2026-12-31. 1,143 all-time stable asset downloads. Language shares by bytes — JavaScript 62.0%, PHP 13.4%, Python 7.2%, CSS 5.9%, Other 11.4%.">
 </picture>
 
 <picture>
