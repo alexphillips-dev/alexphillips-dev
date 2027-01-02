@@ -3,7 +3,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/terminal-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/terminal-motion.svg">
-  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 12 repos, 49 stars, 11 forks, 190 releases.">
+  <img width="100%" src="./assets/terminal.svg" alt="Alex Phillips — Unraid plugins and self-hosted tools. Public GitHub stats — 11 repos, 49 stars, 11 forks, 190 releases.">
 </picture>
 <!-- /terminal -->
 
@@ -14,7 +14,7 @@
   <source media="(max-width: 700px) and (prefers-reduced-motion: no-preference)" srcset="./assets/about-mobile-motion.svg">
   <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/about-motion.svg">
-  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 001. The telephone exchange at Lorn was dismantled before the valley was flooded. Every January the company receives a bag of wet coins from the payphone outside the station. Sealed note. THE TOWN WAS A MICROPHONE.">
+  <img width="100%" src="./assets/about.svg" alt="Archive K-17. Fragment 002. On the first recording of the reservoir floor, a woman can be heard asking for an outside line. The engineer had lowered a thermometer. Sealed note. VALE NEVER LEFT HER CHAIR.">
 </picture>
 <!-- /about -->
 
@@ -107,7 +107,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/analytics-mobile.svg">
-  <img width="100%" src="./assets/analytics.svg" alt="658 public commit contributions and 83 stable releases from 2026-07-05 to 2027-01-01. 1,145 all-time stable asset downloads. Language shares by bytes — JavaScript 62.0%, PHP 13.4%, Python 7.2%, CSS 5.9%, Other 11.4%.">
+  <img width="100%" src="./assets/analytics.svg" alt="657 public commit contributions and 83 stable releases from 2026-07-05 to 2027-01-02. 1,145 all-time stable asset downloads. Language shares by bytes — JavaScript 62.0%, PHP 13.4%, Python 7.2%, CSS 5.9%, Other 11.4%.">
 </picture>
 
 <picture>
